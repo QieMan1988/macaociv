@@ -6,6 +6,8 @@
 
 ![澳門圖志的全澳地圖及探索工具](research/qa-v2/overview.jpg)
 
+[開啟澳門圖志](https://macaociv-city-atlas.coolgwt.chatgpt.site/) · [MacaoCiv 原始碼](https://github.com/QieMan1988/macaociv)
+
 ## 2.4 · 全部地點校準
 
 進入「資料百科 → 地點校準」，可查看 54 處地點、每一處的代表位置、原始來源和位移，亦可下載含新舊經緯度的 CSV。32 個沿用的座標與來源一致，另有 22 個已修正。澳門歷史城區的 30 處組成地點全部收錄。
