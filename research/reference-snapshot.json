@@ -1,0 +1,16 @@
+{
+  "reference_a": {
+    "repository": "threeaus/chinaciv",
+    "commit": "386760928b3c6615fb44e4a8fb4fbebb5489f3d5"
+  },
+  "reference_b": {
+    "url": "https://karpathy.ai/usaciv/usaciv-source.zip",
+    "sha256": "52b3b2c3cf189b8ceff2376c48188db7ec88634d6a0f73ae254077ed50306314",
+    "retrieved_date": "2026-11-27"
+  },
+  "geography": {
+    "url": "https://overpass-api.de/api/interpreter",
+    "query_scope": "22.095,113.505,22.24,113.615 — coastline, water, primary/secondary/trunk roads, light rail",
+    "raw_sha256": "52562f94f282b2833ed1dd90371c9899a63f07d41473fd3eec75fdd33f5b7aa8"
+  }
+}

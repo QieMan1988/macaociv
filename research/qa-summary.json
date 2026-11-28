@@ -1,0 +1,29 @@
+{
+  "verified_at": "2026-11-27T22:51:00+08:00",
+  "environment": "Cloud Chrome; desktop plus 390x844 and 768x844 iframe viewports",
+  "checks_passed": [
+    "JavaScript syntax for data.js, map.js and app.js",
+    "29 unique places; 6 lenses; 17 sources; valid cross-reference identifiers",
+    "Annual visitor subtotals reconcile across overnight/day and entry modes",
+    "Age proportions reconcile to 100 percent with derived 15-64 share explicitly labelled",
+    "Desktop search for hospital and selected-place detail navigation",
+    "Guided tour initial chapter and next-chapter navigation",
+    "City observatory statistics and source/methodology dialogs",
+    "Home reset returns all-map state",
+    "390px mobile viewport has no document horizontal overflow; all six theme controls fit",
+    "Mobile nature theme selection and city observatory layout",
+    "Mobile icon navigation has accessible labels",
+    "Self-contained HTML download completed through the browser"
+  ],
+  "not_claimed": [
+    "Physical-device testing",
+    "Pixel-accurate cadastral boundaries",
+    "Complete facility inventory",
+    "Live or automatically refreshed statistics"
+  ],
+  "known_data_limits": [
+    "Curated approximate WGS84 place locations",
+    "Decorative urban and woodland models are not measured spatial statistics",
+    "No demographic or economic allocation to individual hexagons"
+  ]
+}

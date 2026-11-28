@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ama",
+    "pass": true,
+    "coordinates": "22.186120°N, 113.531328°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32042",
+    "name": "妈阁庙",
+    "number": "官方名称：妈祖阁（妈阁庙）文化局游径编号：1 / 30"
+  },
+  {
+    "id": "moorish-barracks",
+    "pass": true,
+    "coordinates": "22.187560°N, 113.532715°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32044",
+    "name": "港务局大楼（原摩尔兵营）",
+    "number": "官方名称：海事及水务局大楼（原摩尔兵营旧址）文化局游径编号：3 / 30"
+  },
+  {
+    "id": "mandarin",
+    "pass": true,
+    "coordinates": "22.188491°N, 113.534324°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32046",
+    "name": "郑家大屋",
+    "number": "官方名称：郑家大屋文化局游径编号：5 / 30"
+  },
+  {
+    "id": "st-lawrence",
+    "pass": true,
+    "coordinates": "22.190687°N, 113.536777°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32047",
+    "name": "圣老楞佐堂（风顺堂）",
+    "number": "官方名称：圣老楞佐堂及前地（风顺堂）文化局游径编号：6 / 30"
+  },
+  {
+    "id": "st-joseph",
+    "pass": true,
+    "coordinates": "22.191922°N, 113.537474°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32048",
+    "name": "圣若瑟修院及圣堂",
+    "number": "官方名称：圣若瑟修院大楼、圣若瑟修院教堂、前地及石阶文化局游径编号：7 / 30"
+  },
+  {
+    "id": "dom-pedro",
+    "pass": true,
+    "coordinates": "22.191955°N, 113.538262°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32050",
+    "name": "岗顶剧院",
+    "number": "官方名称：岗顶剧院文化局游径编号：9 / 30"
+  },
+  {
+    "id": "ho-tung",
+    "pass": true,
+    "coordinates": "22.192356°N, 113.537611°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32051",
+    "name": "何东图书馆",
+    "number": "官方名称：何东图书馆大楼文化局游径编号：10 / 30"
+  },
+  {
+    "id": "st-augustine",
+    "pass": true,
+    "coordinates": "22.192373°N, 113.538355°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32052",
+    "name": "圣奥斯定堂",
+    "number": "官方名称：圣奥斯定堂文化局游径编号：11 / 30"
+  },
+  {
+    "id": "leal-senado",
+    "pass": true,
+    "coordinates": "22.193417°N, 113.539628°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32053",
+    "name": "市政署大楼",
+    "number": "官方名称：巿政署大楼（原巿政厅旧址）文化局游径编号：12 / 30"
+  },
+  {
+    "id": "sam-kai",
+    "pass": true,
+    "coordinates": "22.194040°N, 113.539419°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32055",
+    "name": "三街会馆（关帝庙）",
+    "number": "官方名称：三街会馆（关帝古庙）文化局游径编号：14 / 30"
+  },
+  {
+    "id": "holy-house",
+    "pass": true,
+    "coordinates": "22.193731°N, 113.540180°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32056",
+    "name": "仁慈堂大楼",
+    "number": "官方名称：澳门仁慈堂大楼文化局游径编号：15 / 30"
+  },
+  {
+    "id": "cathedral",
+    "pass": true,
+    "coordinates": "22.193668°N, 113.541490°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32057",
+    "name": "主教座堂（大堂）",
+    "number": "官方名称：主教座堂（大堂）文化局游径编号：16 / 30"
+  },
+  {
+    "id": "lou-kau",
+    "pass": true,
+    "coordinates": "22.194208°N, 113.541170°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32059",
+    "name": "卢家大屋",
+    "number": "官方名称：卢家大屋文化局游径编号：18 / 30"
+  },
+  {
+    "id": "st-dominic",
+    "pass": true,
+    "coordinates": "22.194681°N, 113.540412°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32060",
+    "name": "玫瑰圣母堂（板樟堂）",
+    "number": "官方名称：玫瑰圣母堂（板樟堂）文化局游径编号：19 / 30"
+  },
+  {
+    "id": "stpaul",
+    "pass": true,
+    "coordinates": "22.197418°N, 113.540839°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32062",
+    "name": "大三巴牌坊",
+    "number": "官方名称：圣保禄学院天主之母教堂遗址（大三巴牌坊、前地及石阶）文化局游径编号：21 / 30"
+  },
+  {
+    "id": "na-tcha",
+    "pass": true,
+    "coordinates": "22.197708°N, 113.540658°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32065",
+    "name": "哪咤庙（大三巴）",
+    "number": "官方名称：哪咤庙（大三巴）文化局游径编号：23 / 30"
+  },
+  {
+    "id": "old-city-walls",
+    "pass": true,
+    "coordinates": "22.197657°N, 113.540562°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32066",
+    "name": "旧城墙遗迹",
+    "number": "官方名称：城墙遗迹（圣方济各斜巷一段）文化局游径编号：24 / 30"
+  },
+  {
+    "id": "mount-fortress",
+    "pass": true,
+    "coordinates": "22.196980°N, 113.542249°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32067",
+    "name": "大炮台",
+    "number": "官方名称：大炮台（中央炮台）文化局游径编号：25 / 30"
+  },
+  {
+    "id": "st-anthony",
+    "pass": true,
+    "coordinates": "22.198969°N, 113.539464°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32068",
+    "name": "圣安多尼堂（花王堂）",
+    "number": "官方名称：圣安多尼堂及前地（花王堂）文化局游径编号：26 / 30"
+  },
+  {
+    "id": "casa-garden",
+    "pass": true,
+    "coordinates": "22.200229°N, 113.539847°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32069",
+    "name": "东方基金会会址",
+    "number": "官方名称：东方基金会会址（原贾梅士花园房屋旧址）文化局游径编号：27 / 30"
+  },
+  {
+    "id": "protestant-cemetery",
+    "pass": true,
+    "coordinates": "22.199787°N, 113.539977°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32070",
+    "name": "基督教坟场",
+    "number": "官方名称：基督教坟场文化局游径编号：28 / 30"
+  },
+  {
+    "id": "guia",
+    "pass": true,
+    "coordinates": "22.196466°N, 113.549618°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32072",
+    "name": "东望洋炮台及灯塔",
+    "number": "官方名称：东望洋炮台、圣母雪地殿教堂及灯塔文化局游径编号：30 / 30"
+  },
+  {
+    "id": "ama-square",
+    "pass": true,
+    "coordinates": "22.186279°N, 113.530906°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32043",
+    "name": "妈阁庙前地",
+    "number": "官方名称：妈阁庙前地文化局游径编号：2 / 30"
+  },
+  {
+    "id": "lilau-square",
+    "pass": true,
+    "coordinates": "22.188458°N, 113.535008°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32045",
+    "name": "亚婆井前地",
+    "number": "官方名称：亚婆井前地文化局游径编号：4 / 30"
+  },
+  {
+    "id": "st-augustine-square",
+    "pass": true,
+    "coordinates": "22.192329°N, 113.538214°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32049",
+    "name": "岗顶前地",
+    "number": "官方名称：岗顶前地文化局游径编号：8 / 30"
+  },
+  {
+    "id": "senado",
+    "pass": true,
+    "coordinates": "22.193676°N, 113.539909°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32054",
+    "name": "议事亭前地",
+    "number": "官方名称：议事亭前地文化局游径编号：13 / 30"
+  },
+  {
+    "id": "cathedral-square",
+    "pass": true,
+    "coordinates": "22.193743°N, 113.541133°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32058",
+    "name": "大堂前地",
+    "number": "官方名称：大堂前地文化局游径编号：17 / 30"
+  },
+  {
+    "id": "st-dominic-square",
+    "pass": true,
+    "coordinates": "22.194403°N, 113.540488°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32061",
+    "name": "板樟堂前地",
+    "number": "官方名称：板樟堂前地文化局游径编号：20 / 30"
+  },
+  {
+    "id": "jesuit-square",
+    "pass": true,
+    "coordinates": "22.196714°N, 113.540824°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32063",
+    "name": "耶稣会纪念广场",
+    "number": "官方名称：耶稣会纪念广场文化局游径编号：22 / 30"
+  },
+  {
+    "id": "camoes-square",
+    "pass": true,
+    "coordinates": "22.199545°N, 113.539496°E",
+    "link": "https://www.culturalheritage.mo/gb/plans/21010/32071",
+    "name": "白鸽巢前地",
+    "number": "官方名称：白鸽巢前地文化局游径编号：29 / 30"
+  }
+]

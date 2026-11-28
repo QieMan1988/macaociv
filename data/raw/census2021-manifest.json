@@ -1,0 +1,43 @@
+{
+  "census-full.pdf": {
+    "bytes": 54899998,
+    "sha256": "7860f14294653f86274e5bc0039823803dc1821b65e013c6b0fc416748090997"
+  },
+  "census-summary.pdf": {
+    "bytes": 9870514,
+    "sha256": "121a7931a2fe3d39b156353d33c241c0fa709e08fa62a77b5e212b811872e2f1"
+  },
+  "districts-native.json": {
+    "bytes": 916636,
+    "sha256": "10c2403f3da779ec932bb4b47dc0d117d423f659a20b07951b1649256bd338b0"
+  },
+  "density-features.json": {
+    "bytes": 25167,
+    "sha256": "5b8d955c0ec7ab9d45244b50e989f4563c7fd217acd4ed641365ae414178ede2"
+  },
+  "landcover-9-native.json": {
+    "bytes": 9671738,
+    "sha256": "09e1cac87ca2fae6373b1e40447af2df5ef57342c05ab007e3d25eeee8a73d05"
+  },
+  "landcover-10-native.json": {
+    "bytes": 501921,
+    "sha256": "e6a93e98186de25a0b74980c880662d3b5c7981c3d250836c099d150a4d0c76a"
+  },
+  "N22E113.hgt.gz": {
+    "bytes": 7193463,
+    "sha256": "9d3301dd0ed572aa8fa9c8a3ac36e4f9dd37923112b2838eb4937dadcf726536"
+  },
+  "coordinate_processing": {
+    "input": "DSEC native Macau metric grid; service labels it wkid 3064, which does not match EPSG:3064",
+    "used_crs": "EPSG:8433 Macau Grid",
+    "output": "EPSG:4326 WGS84",
+    "method": "PyProj inverse Macau Grid + Macao 1920 to WGS84 (1)",
+    "caveat": "Conceptual map; no survey accuracy asserted. Bounds verified against Macao extent and rendered coastline."
+  },
+  "source_urls": {
+    "census-full.pdf": "https://www.dsec.gov.mo/getAttachment/b9cf8539-4731-48a9-8319-116d761ea03a/C_CEN_PUB_2021_Y.aspx",
+    "census-summary.pdf": "https://www.dsec.gov.mo/getAttachment/dfc328bb-b9ec-47a4-a61e-a912eab7fbab/2021ResultSummary.aspx",
+    "gis_service": "https://www.dsec.gov.mo/CensusGIS/rest/services/Production2021/Census2021_Density23_CN_v2/MapServer",
+    "N22E113.hgt.gz": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N22/N22E113.hgt.gz"
+  }
+}

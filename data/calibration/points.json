@@ -1,0 +1,1180 @@
+{
+  "date": "2026-11-28",
+  "baseline": "e7a377c640c9baa9fdb86d032d6751ac4e587ac7",
+  "crs": "EPSG:4326",
+  "sources": {
+    "ports": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/travelessential/before-you-travel/ports-of-entry",
+      "sha256": "2e3a6785d1b9aa044867c5e1f6f742a51bb6418355ec7d8d5c107de39976d562"
+    },
+    "attractions": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/sightseeing/other-attractions",
+      "sha256": "ca4a1ab1f750269592d37a1174d0ec3baa24f1f031708dea2481de84febd57fa"
+    },
+    "cunha": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/sightseeing/other-attractions/rua-do-cunha",
+      "sha256": "b7e6a2ec231021dd7e757d17d0d0ebb0a5a779e6ade2b48efec060e67afdfe1f"
+    },
+    "galmuseum": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/sightseeing/museums-and-galleries",
+      "sha256": "5a8fa8d6eb5b92ee919953896f6a8b9f3c92d577982ece2c7fecdf3014f9164a"
+    },
+    "seacpai": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/sightseeing/gardens/seac-pai-van-park",
+      "sha256": "b33a5514f1705ce278819c6891b5bae4c3c0face293bebaed498d11d417fe647"
+    },
+    "camoes": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/sightseeing/gardens/luis-de-camoes-park",
+      "sha256": "d53da2146b98e9517d708097c75589a383406b035d2573c5d9cd42a070451e95"
+    },
+    "hacsa": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/shows-and-entertainment/sports-and-recreation/beaches-and-nautical-sports",
+      "sha256": "566f7b3a7541f505aaaa679db8ec117d1678097dd8538cb152ebbda8148a1997"
+    },
+    "coloanetour": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/step-out-macao/coloane",
+      "sha256": "e47f446d1caeeaf47c416151f3b77df7d70be1e30f33a27e2f4124e145b44a74"
+    },
+    "galaxy": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/accommodation/galaxy/",
+      "sha256": "b9b2824448d3a9adeebcf8b373670f8c9fe4787bdf83a5a5071e1ba41df869fb"
+    },
+    "wynn": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/accommodation/wynn-palace/",
+      "sha256": "5c35d23f7f2eb63a50890eaec12e37b30b073749fced690d9f4212f9415f3a5a"
+    },
+    "venetian": {
+      "publisher": "澳門特別行政區政府旅遊局",
+      "url": "https://www.macaotourism.gov.mo/zh-hant/accommodation/the-venetian-macao/",
+      "sha256": "c334014d1f758e46fb6f02795a727e4e464583c2deec1d10ad397a046deb4382"
+    },
+    "conde": {
+      "publisher": "澳門衛生局",
+      "url": "https://ssm.gov.mo/portal/content/ch/chcsjcontact.aspx",
+      "sha256": "6f8c0639acd6d286a32d6f61fac3406bc093245226f142a74a8cb3f040d7b834"
+    },
+    "kiangwu": {
+      "publisher": "鏡湖醫院",
+      "url": "https://www.kwh.org.mo/kwh/article/360",
+      "sha256": "f08df91a4683f0ca44af36400e7e7c3ae2728be9de6db4df952117889c3eb966"
+    },
+    "um": {
+      "publisher": "澳門大學",
+      "url": "https://www.um.edu.mo/zh-hant/contact/",
+      "sha256": "217603496e4bdd29c4786f7c0dfe8f616e86de49192c6d37fe495c0e37e62c17"
+    },
+    "dsec-buildings": {
+      "publisher": "澳門統計暨普查局 · 2021人口普查 GIS",
+      "url": "https://www.dsec.gov.mo/CensusGIS/rest/services/Census2021MapV5/MapServer/5",
+      "queryUrl": "https://www.dsec.gov.mo/CensusGIS/rest/services/Census2021MapV5/MapServer/5/query?where=CensusGIS.dbo.building2021_202107.Nome_Edf_C+LIKE+%27%25%E5%AE%A2%E9%81%8B%E7%A2%BC%E9%A0%AD%25%27+OR+CensusGIS.dbo.building2021_202107.Nome_Edf_C+LIKE+%27%25%E5%AE%A2%E9%81%8B%E5%A4%A7%E6%A8%93%25%27+OR+CensusGIS.dbo.building2021_202107.Nome_Edf_C+LIKE+%27%25%E9%82%8A%E6%AA%A2%E5%A4%A7%E6%A8%93%25%27+OR+CensusGIS.dbo.building2021_202107.Nome_Edf_C+LIKE+%27%25%E6%BE%B3%E9%96%80%E7%90%86%E5%B7%A5%E5%AD%B8%E9%99%A2%25%27+OR+CensusGIS.dbo.building2021_202107.Nome_Edf_C+LIKE+%27%25%E6%BE%B3%E9%96%80%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%25%27&outFields=CensusGIS.DBO.GIS2021_Geocode_DSEC_All_with_joined_n1_Geocode.OBJECTID_1%2CCensusGIS.dbo.building2021_202107.Nome_Edf_C%2CCensusGIS.dbo.building2021_202107.bloco_C&returnGeometry=true&f=pjson",
+      "responseCanonicalSha256": "9918528a58823695e49e4263f2ce15f0ff29ba51191a60a9a026c335d100026e"
+    },
+    "dsec-water": {
+      "publisher": "澳門統計暨普查局 · 2021人口普查 GIS",
+      "url": "https://www.dsec.gov.mo/CensusGIS/rest/services/Census2021MapV5/MapServer/15",
+      "queryUrl": "https://www.dsec.gov.mo/CensusGIS/rest/services/Census2021MapV5/MapServer/15/query?f=pjson&returnGeometry=true&geometry=23817.4233%2C11385.7470&geometryType=esriGeometryPoint&spatialRel=esriSpatialRelIntersects&outFields=OBJECTID%2CHandle",
+      "responseCanonicalSha256": "eabc91a421fbc6234e4e43faba9773c710adf5671647cff6f17e8d9087d7ca6f"
+    },
+    "cultural": {
+      "publisher": "澳門文化局",
+      "url": "https://www.culturalheritage.mo/gb/plans/21010",
+      "sha256": "9ca7382c700d216bb59220d415f1cd91fe2eee432a2c0f3a919268787d252843"
+    },
+    "aacm": {
+      "publisher": "澳門民航局",
+      "url": "https://www.aacm.gov.mo/static/2026/10/20/35ffef2e-f2a9-4002-9ab8-040a8deaaf0c.pdf?filename=AIRAC+AMDT+01%2F26",
+      "sha256": "806e6d3bac12334e5a4fb31aa3c2eb830890a99ab1ab5fd6c3c414ff9163da07"
+    },
+    "hospital": {
+      "publisher": "離島醫療綜合體北京協和醫院澳門醫學中心",
+      "url": "https://www.cmm-pumch.gov.mo/transportation-guide/",
+      "sha256": "30f371278f2bc340fdb2d702215f0f21aef057c01552de6f3d7ec47bd1383114"
+    }
+  },
+  "places": [
+    {
+      "id": "stpaul",
+      "name": "大三巴牌坊",
+      "before": [
+        113.54083940119918,
+        22.19741790001639
+      ],
+      "coord": [
+        113.54083940119918,
+        22.19741790001639
+      ],
+      "source": "cultural",
+      "record": "游徑 21 / 32062",
+      "anchor": "圣保禄学院天主之母教堂遗址（大三巴牌坊、前地及石阶）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32062",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "senado",
+      "name": "议事亭前地",
+      "before": [
+        113.53990918524933,
+        22.19367616667077
+      ],
+      "coord": [
+        113.53990918524933,
+        22.19367616667077
+      ],
+      "source": "cultural",
+      "record": "游徑 13 / 32054",
+      "anchor": "议事亭前地",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32054",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "ama",
+      "name": "妈阁庙",
+      "before": [
+        113.53132773584134,
+        22.186119665841602
+      ],
+      "coord": [
+        113.53132773584134,
+        22.186119665841602
+      ],
+      "source": "cultural",
+      "record": "游徑 1 / 32042",
+      "anchor": "妈祖阁（妈阁庙）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32042",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "guia",
+      "name": "东望洋炮台及灯塔",
+      "before": [
+        113.54961796662833,
+        22.19646641202069
+      ],
+      "coord": [
+        113.54961796662833,
+        22.19646641202069
+      ],
+      "source": "cultural",
+      "record": "游徑 30 / 32072",
+      "anchor": "东望洋炮台、圣母雪地殿教堂及灯塔",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32072",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "mandarin",
+      "name": "郑家大屋",
+      "before": [
+        113.53432441008195,
+        22.18849114239345
+      ],
+      "coord": [
+        113.53432441008195,
+        22.18849114239345
+      ],
+      "source": "cultural",
+      "record": "游徑 5 / 32046",
+      "anchor": "郑家大屋",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32046",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "taipahouses",
+      "name": "龙环葡韵",
+      "before": [
+        113.56002,
+        22.15388
+      ],
+      "coord": [
+        113.55995799593398,
+        22.154085620126637
+      ],
+      "source": "galmuseum",
+      "record": "/sightmap/groups/experience-sightseeing/zh-hant/museums-and-galleries/sights/18",
+      "anchor": "龍環葡韻住宅群",
+      "basis": "published-point",
+      "note": "",
+      "moveMeters": 23.7,
+      "surface": "land"
+    },
+    {
+      "id": "tower",
+      "name": "澳门旅游塔",
+      "before": [
+        113.53694,
+        22.17976
+      ],
+      "coord": [
+        113.53757,
+        22.180118
+      ],
+      "source": "attractions",
+      "record": "/sightmap/groups/experience-sightseeing/zh-hant/other-attractions/sights/1",
+      "anchor": "旅遊塔會展娛樂中心",
+      "basis": "published-point",
+      "note": "",
+      "moveMeters": 76.1,
+      "surface": "land"
+    },
+    {
+      "id": "cunha",
+      "name": "官也街",
+      "before": [
+        113.55726,
+        22.15356
+      ],
+      "coord": [
+        113.55702516862192,
+        22.15355575257243
+      ],
+      "source": "cunha",
+      "record": "/sightmap/entities/zh-hant/sightseeing/other-attractions/rua-do-cunha",
+      "anchor": "官也街步行街代表點",
+      "basis": "published-point",
+      "note": "",
+      "moveMeters": 24.2,
+      "surface": "land"
+    },
+    {
+      "id": "venetian",
+      "name": "威尼斯人 · 金光会展",
+      "before": [
+        113.55998,
+        22.14843
+      ],
+      "coord": [
+        113.56047145204877,
+        22.14819952654166
+      ],
+      "source": "venetian",
+      "record": "/accommodation/hotels/the-venetian-macao/zh-hant",
+      "anchor": "威尼斯人酒店，代表綜合體",
+      "basis": "published-point",
+      "note": "旅遊局酒店記錄；點位不指向展館入口或整個度假區的中心。",
+      "moveMeters": 56.7,
+      "surface": "land"
+    },
+    {
+      "id": "galaxy",
+      "name": "澳门银河",
+      "before": [
+        113.55399,
+        22.14947
+      ],
+      "coord": [
+        113.55346614079605,
+        22.150252789617028
+      ],
+      "source": "galaxy",
+      "record": "/accommodation/hotels/galaxy/zh-hant",
+      "anchor": "銀河酒店，代表度假區",
+      "basis": "published-point",
+      "note": "旅遊局酒店記錄；點位不指向展館入口或整個度假區的中心。",
+      "moveMeters": 102.4,
+      "surface": "land"
+    },
+    {
+      "id": "wynn",
+      "name": "永利皇宫",
+      "before": [
+        113.571,
+        22.14704
+      ],
+      "coord": [
+        113.57120598427736,
+        22.147695528575255
+      ],
+      "source": "wynn",
+      "record": "/accommodation/hotels/wynn-palace/zh-hant",
+      "anchor": "永利皇宮酒店",
+      "basis": "published-point",
+      "note": "旅遊局酒店記錄；點位不指向展館入口或整個度假區的中心。",
+      "moveMeters": 75.9,
+      "surface": "land"
+    },
+    {
+      "id": "bordergate",
+      "name": "关闸口岸",
+      "before": [
+        113.54944,
+        22.21489
+      ],
+      "coord": [
+        113.54931,
+        22.216357
+      ],
+      "source": "ports",
+      "record": "/bordercheckpoints/borderCheckpoints/zh-hant/data/types/2/checkpoints/0",
+      "anchor": "關閘口岸",
+      "basis": "published-point",
+      "note": "旅遊局口岸地圖標記；不代表某個閘口或大樓中心。",
+      "moveMeters": 163.7,
+      "surface": "land"
+    },
+    {
+      "id": "qingmao",
+      "name": "青茂口岸",
+      "before": [
+        113.54153,
+        22.21425
+      ],
+      "coord": [
+        113.54200550081634,
+        22.213063792449574
+      ],
+      "source": "ports",
+      "record": "/bordercheckpoints/borderCheckpoints/zh-hant/data/types/2/checkpoints/4",
+      "anchor": "青茂口岸",
+      "basis": "published-point",
+      "note": "旅遊局口岸地圖標記；不代表某個閘口或大樓中心。",
+      "moveMeters": 140.7,
+      "surface": "land"
+    },
+    {
+      "id": "hzmb",
+      "name": "港珠澳大桥澳门口岸",
+      "before": [
+        113.57858,
+        22.2031
+      ],
+      "coord": [
+        113.5748382,
+        22.2015844
+      ],
+      "source": "ports",
+      "record": "/bordercheckpoints/borderCheckpoints/zh-hant/data/types/2/checkpoints/1",
+      "anchor": "港珠澳大橋澳門口岸",
+      "basis": "published-point",
+      "note": "旅遊局口岸地圖標記；不代表某個閘口或大樓中心。",
+      "moveMeters": 420.5,
+      "surface": "land"
+    },
+    {
+      "id": "hengqin",
+      "name": "横琴口岸澳门口岸区",
+      "before": [
+        113.54445,
+        22.13758
+      ],
+      "coord": [
+        113.5457,
+        22.14052289
+      ],
+      "source": "ports",
+      "record": "/bordercheckpoints/borderCheckpoints/zh-hant/data/types/2/checkpoints/2",
+      "anchor": "橫琴口岸澳門口岸區",
+      "basis": "published-point",
+      "note": "旅遊局口岸地圖標記；不代表某個閘口或大樓中心。",
+      "moveMeters": 351.7,
+      "surface": "land"
+    },
+    {
+      "id": "airport",
+      "name": "澳门国际机场",
+      "before": [
+        113.59138888888889,
+        22.149444444444445
+      ],
+      "coord": [
+        113.59138888888889,
+        22.149444444444445
+      ],
+      "source": "aacm",
+      "record": "VMMC AD 2.2 §1",
+      "anchor": "ARP 跑道中點",
+      "basis": "published-point",
+      "note": "民航局航行資料彙編的機場參考點。客運大樓另有標記。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "taipaferry",
+      "name": "氹仔客运码头",
+      "before": [
+        113.58347,
+        22.16414
+      ],
+      "coord": [
+        113.5760238,
+        22.1635598
+      ],
+      "source": "ports",
+      "record": "/bordercheckpoints/borderCheckpoints/zh-hant/data/types/1/checkpoints/2",
+      "anchor": "客運碼頭大樓",
+      "basis": "published-point",
+      "note": "官方標記與氹仔客運碼頭大樓輪廓相交。",
+      "secondary": "https://www.openstreetmap.org/way/709157095",
+      "moveMeters": 769.5,
+      "surface": "land"
+    },
+    {
+      "id": "outerferry",
+      "name": "外港客运码头",
+      "before": [
+        113.55843,
+        22.19743
+      ],
+      "coord": [
+        113.559132,
+        22.197108
+      ],
+      "source": "ports",
+      "record": "/bordercheckpoints/borderCheckpoints/zh-hant/data/types/1/checkpoints/0",
+      "anchor": "客運碼頭大樓",
+      "basis": "published-point",
+      "note": "官方標記在客運碼頭建築輪廓內。部分樓面伸到海岸線外，保留樓面下方的水域。",
+      "secondary": "https://www.openstreetmap.org/way/709236761",
+      "moveMeters": 80.7,
+      "surface": "water"
+    },
+    {
+      "id": "conde",
+      "name": "仁伯爵综合医院",
+      "before": [
+        113.54701,
+        22.19364
+      ],
+      "coord": [
+        113.5466151,
+        22.1940485
+      ],
+      "source": "conde",
+      "record": "Google Maps place !3d/!4d",
+      "anchor": "半島主院區",
+      "basis": "published-point",
+      "note": "取官方聯絡頁連結內的地點標記；未使用地圖鏡頭中心。",
+      "moveMeters": 61.0,
+      "surface": "land"
+    },
+    {
+      "id": "kiangwu",
+      "name": "镜湖医院",
+      "before": [
+        113.54301,
+        22.19936
+      ],
+      "coord": [
+        113.542644,
+        22.1994817
+      ],
+      "source": "kiangwu",
+      "record": "Google Maps place !3d/!4d",
+      "anchor": "半島主院區",
+      "basis": "published-point",
+      "note": "取官方聯絡頁連結內的地點標記；未使用地圖鏡頭中心。",
+      "moveMeters": 40.0,
+      "surface": "land"
+    },
+    {
+      "id": "union",
+      "name": "澳门协和医院",
+      "before": [
+        113.565285,
+        22.136492
+      ],
+      "coord": [
+        113.565285,
+        22.136492
+      ],
+      "source": "hospital",
+      "record": "OSM mlat/mlon",
+      "anchor": "協和澳門醫學中心院區",
+      "basis": "published-point",
+      "note": "採用院方交通指南的地圖標記；石排灣水塘位於院區南側。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "um",
+      "name": "澳门大学横琴校区",
+      "before": [
+        113.54475,
+        22.13067
+      ],
+      "coord": [
+        113.5440792,
+        22.133755
+      ],
+      "source": "um",
+      "record": "UM eMap node/11393744119",
+      "anchor": "橫琴校區行政樓 N6，傳訊部 G012",
+      "basis": "linked-feature",
+      "secondary": "https://www.openstreetmap.org/node/11393744119",
+      "note": "澳大聯絡頁指定的校園地圖物件；其節點提供經緯度。",
+      "moveMeters": 349.9,
+      "surface": "land"
+    },
+    {
+      "id": "must",
+      "name": "澳门科技大学",
+      "before": [
+        113.56946,
+        22.15026
+      ],
+      "coord": [
+        113.56576022220798,
+        22.151671415687655
+      ],
+      "source": "dsec-buildings",
+      "record": "MapServer/5 / OBJECTID_1 9238",
+      "native": [
+        22714.68797417463,
+        13409.789044634312
+      ],
+      "anchor": "氹仔校區的普查建築物標記",
+      "basis": "projected-point",
+      "secondary": "https://www.openstreetmap.org/relation/10737363",
+      "note": "2021 年普查建築物標記由 Macau Grid 轉為 WGS84，並核對位於現有校園範圍。",
+      "moveMeters": 412.1,
+      "surface": "land"
+    },
+    {
+      "id": "mpu",
+      "name": "澳门理工大学",
+      "before": [
+        113.55134,
+        22.19239
+      ],
+      "coord": [
+        113.55145301523987,
+        22.193974290245816
+      ],
+      "source": "dsec-buildings",
+      "record": "MapServer/5 / OBJECTID_1 7711",
+      "native": [
+        21236.38511260056,
+        18093.20866153246
+      ],
+      "anchor": "高美士街主校部（普查時名為澳門理工學院）",
+      "basis": "projected-point",
+      "secondary": "https://www.openstreetmap.org/relation/18408013",
+      "note": "2021 年普查建築物標記由 Macau Grid 轉為 WGS84，並核對位於現有校園範圍。",
+      "moveMeters": 176.5,
+      "surface": "land"
+    },
+    {
+      "id": "hacsa",
+      "name": "黑沙海滩",
+      "before": [
+        113.57438,
+        22.11927
+      ],
+      "coord": [
+        113.5712877,
+        22.1217456
+      ],
+      "source": "hacsa",
+      "record": "/sightmap/entities/zh-hant/shows-and-entertainment/sports-and-recreation/beaches-and-nautical-sports/subsights/1",
+      "anchor": "黑沙海灘沙面",
+      "basis": "published-point",
+      "note": "",
+      "moveMeters": 421.0,
+      "surface": "land"
+    },
+    {
+      "id": "seacpai",
+      "name": "石排湾郊野公园",
+      "before": [
+        113.55619,
+        22.12653
+      ],
+      "coord": [
+        113.557971,
+        22.126315
+      ],
+      "source": "seacpai",
+      "record": "/sightmap/entities/zh-hant/sightseeing/gardens/seac-pai-van-park",
+      "anchor": "石排灣郊野公園",
+      "basis": "published-point",
+      "note": "",
+      "moveMeters": 185.0,
+      "surface": "land"
+    },
+    {
+      "id": "coloanevillage",
+      "name": "路环村",
+      "before": [
+        113.55096,
+        22.11378
+      ],
+      "coord": [
+        113.55168946400067,
+        22.117968475592434
+      ],
+      "source": "coloanetour",
+      "record": "/sightmap/groups/tour-step-out-macao/zh-hant/coloane/sights/8",
+      "anchor": "路環村內的恩尼斯總統前地",
+      "basis": "published-point",
+      "note": "以村內有明確官方座標的公共廣場作遊覽定位。",
+      "moveMeters": 471.8,
+      "surface": "land"
+    },
+    {
+      "id": "ka-ho",
+      "name": "九澳水库",
+      "before": [
+        113.58028,
+        22.12983
+      ],
+      "coord": [
+        113.57645247678188,
+        22.133504423251576
+      ],
+      "source": "dsec-water",
+      "record": "MapServer/15 / OBJECTID 301 · Handle 7bd5",
+      "native": [
+        23819.0102984994,
+        11398.862000000001
+      ],
+      "anchor": "九澳水庫水面內部",
+      "basis": "derived-interior",
+      "secondary": "https://www.openstreetmap.org/way/108771201",
+      "note": "從官方水面多邊形求內部代表點，再與同名 OSM 水庫交叉核對。",
+      "moveMeters": 567.8,
+      "surface": "water"
+    },
+    {
+      "id": "camoes",
+      "name": "白鸽巢公园",
+      "before": [
+        113.53959,
+        22.20003
+      ],
+      "coord": [
+        113.53939397653522,
+        22.199895956549582
+      ],
+      "source": "camoes",
+      "record": "/sightmap/entities/zh-hant/sightseeing/gardens/luis-de-camoes-park",
+      "anchor": "白鴿巢公園",
+      "basis": "published-point",
+      "note": "",
+      "moveMeters": 25.1,
+      "surface": "land"
+    },
+    {
+      "id": "ama-square",
+      "name": "妈阁庙前地",
+      "before": [
+        113.530906,
+        22.186279
+      ],
+      "coord": [
+        113.530906,
+        22.186279
+      ],
+      "source": "cultural",
+      "record": "游徑 2 / 32043",
+      "anchor": "妈阁庙前地",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32043",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "moorish-barracks",
+      "name": "港务局大楼（原摩尔兵营）",
+      "before": [
+        113.5327145060187,
+        22.1875604171157
+      ],
+      "coord": [
+        113.5327145060187,
+        22.1875604171157
+      ],
+      "source": "cultural",
+      "record": "游徑 3 / 32044",
+      "anchor": "海事及水务局大楼（原摩尔兵营旧址）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32044",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "lilau-square",
+      "name": "亚婆井前地",
+      "before": [
+        113.5350079311353,
+        22.188457970692152
+      ],
+      "coord": [
+        113.5350079311353,
+        22.188457970692152
+      ],
+      "source": "cultural",
+      "record": "游徑 4 / 32045",
+      "anchor": "亚婆井前地",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32045",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "st-lawrence",
+      "name": "圣老楞佐堂（风顺堂）",
+      "before": [
+        113.53677708713705,
+        22.19068682334543
+      ],
+      "coord": [
+        113.53677708713705,
+        22.19068682334543
+      ],
+      "source": "cultural",
+      "record": "游徑 6 / 32047",
+      "anchor": "圣老楞佐堂及前地（风顺堂）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32047",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "st-joseph",
+      "name": "圣若瑟修院及圣堂",
+      "before": [
+        113.53747442353479,
+        22.191922304804695
+      ],
+      "coord": [
+        113.53747442353479,
+        22.191922304804695
+      ],
+      "source": "cultural",
+      "record": "游徑 7 / 32048",
+      "anchor": "圣若瑟修院大楼、圣若瑟修院教堂、前地及石阶",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32048",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "st-augustine-square",
+      "name": "岗顶前地",
+      "before": [
+        113.53821427920805,
+        22.19232891958684
+      ],
+      "coord": [
+        113.53821427920805,
+        22.19232891958684
+      ],
+      "source": "cultural",
+      "record": "游徑 8 / 32049",
+      "anchor": "岗顶前地",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32049",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "dom-pedro",
+      "name": "岗顶剧院",
+      "before": [
+        113.53826181335009,
+        22.191955270976937
+      ],
+      "coord": [
+        113.53826181335009,
+        22.191955270976937
+      ],
+      "source": "cultural",
+      "record": "游徑 9 / 32050",
+      "anchor": "岗顶剧院",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32050",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "ho-tung",
+      "name": "何东图书馆",
+      "before": [
+        113.53761140320003,
+        22.19235558836533
+      ],
+      "coord": [
+        113.53761140320003,
+        22.19235558836533
+      ],
+      "source": "cultural",
+      "record": "游徑 10 / 32051",
+      "anchor": "何东图书馆大楼",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32051",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "st-augustine",
+      "name": "圣奥斯定堂",
+      "before": [
+        113.53835500084621,
+        22.192373437102255
+      ],
+      "coord": [
+        113.53835500084621,
+        22.192373437102255
+      ],
+      "source": "cultural",
+      "record": "游徑 11 / 32052",
+      "anchor": "圣奥斯定堂",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32052",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "leal-senado",
+      "name": "市政署大楼",
+      "before": [
+        113.53962806243145,
+        22.193416787153186
+      ],
+      "coord": [
+        113.53962806243145,
+        22.193416787153186
+      ],
+      "source": "cultural",
+      "record": "游徑 12 / 32053",
+      "anchor": "巿政署大楼（原巿政厅旧址）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32053",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "sam-kai",
+      "name": "三街会馆（关帝庙）",
+      "before": [
+        113.5394192166444,
+        22.194040252645422
+      ],
+      "coord": [
+        113.5394192166444,
+        22.194040252645422
+      ],
+      "source": "cultural",
+      "record": "游徑 14 / 32055",
+      "anchor": "三街会馆（关帝古庙）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32055",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "holy-house",
+      "name": "仁慈堂大楼",
+      "before": [
+        113.54018030047365,
+        22.193730923786184
+      ],
+      "coord": [
+        113.54018030047365,
+        22.193730923786184
+      ],
+      "source": "cultural",
+      "record": "游徑 15 / 32056",
+      "anchor": "澳门仁慈堂大楼",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32056",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "cathedral",
+      "name": "主教座堂（大堂）",
+      "before": [
+        113.54148955909693,
+        22.193667806365585
+      ],
+      "coord": [
+        113.54148955909693,
+        22.193667806365585
+      ],
+      "source": "cultural",
+      "record": "游徑 16 / 32057",
+      "anchor": "主教座堂（大堂）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32057",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "cathedral-square",
+      "name": "大堂前地",
+      "before": [
+        113.54113253993322,
+        22.193742597008598
+      ],
+      "coord": [
+        113.54113253993322,
+        22.193742597008598
+      ],
+      "source": "cultural",
+      "record": "游徑 17 / 32058",
+      "anchor": "大堂前地",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32058",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "lou-kau",
+      "name": "卢家大屋",
+      "before": [
+        113.54117023740748,
+        22.194208133044135
+      ],
+      "coord": [
+        113.54117023740748,
+        22.194208133044135
+      ],
+      "source": "cultural",
+      "record": "游徑 18 / 32059",
+      "anchor": "卢家大屋",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32059",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "st-dominic",
+      "name": "玫瑰圣母堂（板樟堂）",
+      "before": [
+        113.54041156309187,
+        22.1946811448017
+      ],
+      "coord": [
+        113.54041156309187,
+        22.1946811448017
+      ],
+      "source": "cultural",
+      "record": "游徑 19 / 32060",
+      "anchor": "玫瑰圣母堂（板樟堂）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32060",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "st-dominic-square",
+      "name": "板樟堂前地",
+      "before": [
+        113.54048813387244,
+        22.194403437982395
+      ],
+      "coord": [
+        113.54048813387244,
+        22.194403437982395
+      ],
+      "source": "cultural",
+      "record": "游徑 20 / 32061",
+      "anchor": "板樟堂前地",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32061",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "jesuit-square",
+      "name": "耶稣会纪念广场",
+      "before": [
+        113.5408242505195,
+        22.19671408944501
+      ],
+      "coord": [
+        113.5408242505195,
+        22.19671408944501
+      ],
+      "source": "cultural",
+      "record": "游徑 22 / 32063",
+      "anchor": "耶稣会纪念广场",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32063",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "na-tcha",
+      "name": "哪咤庙（大三巴）",
+      "before": [
+        113.54065808543474,
+        22.197707684953265
+      ],
+      "coord": [
+        113.54065808543474,
+        22.197707684953265
+      ],
+      "source": "cultural",
+      "record": "游徑 23 / 32065",
+      "anchor": "哪咤庙（大三巴）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32065",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "old-city-walls",
+      "name": "旧城墙遗迹",
+      "before": [
+        113.5405615987337,
+        22.197656713163568
+      ],
+      "coord": [
+        113.5405615987337,
+        22.197656713163568
+      ],
+      "source": "cultural",
+      "record": "游徑 24 / 32066",
+      "anchor": "城墙遗迹（圣方济各斜巷一段）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32066",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "mount-fortress",
+      "name": "大炮台",
+      "before": [
+        113.5422485982981,
+        22.196979819793814
+      ],
+      "coord": [
+        113.5422485982981,
+        22.196979819793814
+      ],
+      "source": "cultural",
+      "record": "游徑 25 / 32067",
+      "anchor": "大炮台（中央炮台）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32067",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "st-anthony",
+      "name": "圣安多尼堂（花王堂）",
+      "before": [
+        113.53946443004473,
+        22.19896876197371
+      ],
+      "coord": [
+        113.53946443004473,
+        22.19896876197371
+      ],
+      "source": "cultural",
+      "record": "游徑 26 / 32068",
+      "anchor": "圣安多尼堂及前地（花王堂）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32068",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "casa-garden",
+      "name": "东方基金会会址",
+      "before": [
+        113.53984723084496,
+        22.200228568192472
+      ],
+      "coord": [
+        113.53984723084496,
+        22.200228568192472
+      ],
+      "source": "cultural",
+      "record": "游徑 27 / 32069",
+      "anchor": "东方基金会会址（原贾梅士花园房屋旧址）",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32069",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "protestant-cemetery",
+      "name": "基督教坟场",
+      "before": [
+        113.53997682551012,
+        22.19978739567859
+      ],
+      "coord": [
+        113.53997682551012,
+        22.19978739567859
+      ],
+      "source": "cultural",
+      "record": "游徑 28 / 32070",
+      "anchor": "基督教坟场",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32070",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    },
+    {
+      "id": "camoes-square",
+      "name": "白鸽巢前地",
+      "before": [
+        113.53949551583626,
+        22.199544783689326
+      ],
+      "coord": [
+        113.53949551583626,
+        22.199544783689326
+      ],
+      "source": "cultural",
+      "record": "游徑 29 / 32071",
+      "anchor": "白鸽巢前地",
+      "basis": "published-point",
+      "detailUrl": "https://www.culturalheritage.mo/gb/plans/21010/32071",
+      "note": "文化局歷史城區游徑公布的地圖代表點。",
+      "moveMeters": 0.0,
+      "surface": "land"
+    }
+  ]
+}

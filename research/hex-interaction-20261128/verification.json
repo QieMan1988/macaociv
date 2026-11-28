@@ -1,0 +1,154 @@
+{
+  "version": "2.2",
+  "verified": "2026-11-28",
+  "scope": "六边形地块交互修复；保留机场及完整世遗名录",
+  "baseline": {
+    "commit": "0e8e5b8ae5e5608a322207131ca6719ccb7ee7db",
+    "observed": "默认地形，点击氹仔普通格后无状态变化",
+    "cause": "地图命中函数只检查地点/旗标；普通分区点击仅在数值透镜或边界图层开启时执行。没有逐格逆坐标定位。"
+  },
+  "references": [
+    {
+      "file": "references/china-main.js",
+      "url": "https://raw.githubusercontent.com/threeaus/chinaciv/386760928b3c6615fb44e4a8fb4fbebb5489f3d5/web/js/main.js",
+      "sha256": "0b4d8cafecd6d7e4f8f9d1169e6505b017c5ae3ee59b68451ad019efffcaac2f"
+    },
+    {
+      "file": "references/china-hex.js",
+      "url": "https://raw.githubusercontent.com/threeaus/chinaciv/386760928b3c6615fb44e4a8fb4fbebb5489f3d5/web/js/hex.js",
+      "sha256": "0a7e4af8d3218842611f6d1c229dd4244971ad1ad22b771c17245e166c0036c9"
+    },
+    {
+      "file": "references/china-tooltip.js",
+      "url": "https://raw.githubusercontent.com/threeaus/chinaciv/386760928b3c6615fb44e4a8fb4fbebb5489f3d5/web/js/ui/tooltip.js",
+      "sha256": "f09c45251f40d6d6aad3c4eea2b63e19105323756720efcbda6f6aa0eab8d921"
+    },
+    {
+      "file": "references/usa-main.js",
+      "url": "https://karpathy.ai/usaciv/js/main.js",
+      "sha256": "33b2801c73263c5298ade555ea7eff591108dc1f1fa262d5f0f6ca2aaa6f0061"
+    },
+    {
+      "file": "references/usa-tooltip.js",
+      "url": "https://karpathy.ai/usaciv/js/ui/tooltip.js",
+      "sha256": "7bc22d299a39423e982b05398456de572f80db3a2cea6e73a4a29af01e19042d"
+    },
+    {
+      "file": "references/usa-map.js",
+      "url": "https://karpathy.ai/usaciv/js/render/map.js",
+      "sha256": "d8b3be29e6a6ded67350d14ec215ab1653c833b0ec401d63ff21e2ddd8ba8cff"
+    }
+  ],
+  "reference_behavior": {
+    "both": "屏幕转地图坐标 → hex cellAt → 悬停地形与透镜信息；城市/图层优先，普通陆地点击所属州/省。",
+    "usa": "main.js cellAt around 858, hover around 924, tap around 999; render/map.js hover outline around 679.",
+    "china": "固定提交3867609，main.js cellAt around 888, hover around 954, tap around 1029.",
+    "method": "逐段源码核验；不把源代码检查描述成两项目全部页面已点击。"
+  },
+  "implemented": [
+    "独立逐格命中，适用于全部透镜及关闭标记/边界时",
+    "悬停白边、地形/高程/透镜提示",
+    "金边选中、格中心坐标、关联23个2021统计分区",
+    "海面、周边陆地及未覆盖格说明，不捏造格人口",
+    "260ms单击/双击判定；拖动阈值5px；取消和多指状态不选格",
+    "URL保存格id；刷新保留格与栏目；Enter/空格、Esc",
+    "手机地块详情半屏展示，地图选中点保持可见",
+    "地点、机场、世遗聚合优先级不变"
+  ],
+  "geometry_checks": {
+    "pass": true,
+    "cells": 7154,
+    "geometricAssertions": 114464,
+    "cameras": 3,
+    "invalidAndBoundaryInputs": "passed",
+    "heritage": 30,
+    "places": 54,
+    "airportARP": "preserved"
+  },
+  "browser_checks": [
+    {
+      "case": "默认地形普通陆地",
+      "observed": "H3614打开大学及北安湾区；同样坐标在旧版无反馈",
+      "pass": true
+    },
+    {
+      "case": "相邻独立网格",
+      "observed": "H3614 → H3615，坐标随格变化",
+      "pass": true
+    },
+    {
+      "case": "悬停",
+      "observed": "H3763白边与山林、北安及大潭山、人口密度1580提示；H3615金边保留",
+      "pass": true
+    },
+    {
+      "case": "跨分区点击",
+      "observed": "H3763打开北安及大潭山区；分区密度1580，标明整个分区",
+      "pass": true
+    },
+    {
+      "case": "切换人口密度透镜",
+      "observed": "所选H3615保持；28,016人/km²带2021普查与整个分区标签",
+      "pass": true
+    },
+    {
+      "case": "刷新恢复",
+      "observed": "H3615、3.5倍镜头、就业栏目恢复；H3337水域也能恢复",
+      "pass": true
+    },
+    {
+      "case": "拖动",
+      "observed": "80×50px拖动改变镜头，不产生cell参数或面板",
+      "pass": true
+    },
+    {
+      "case": "双击",
+      "observed": "1倍变2倍，没有cell参数或面板",
+      "pass": true
+    },
+    {
+      "case": "水域",
+      "observed": "H3337打开水域说明，不显示陆上人口或虚构深度",
+      "pass": true
+    },
+    {
+      "case": "标记关闭",
+      "observed": "off=pois且borders关闭时H3614仍能选中",
+      "pass": true
+    },
+    {
+      "case": "键盘",
+      "observed": "Esc关闭并取消；Enter重新选择镜头中心H3614",
+      "pass": true
+    },
+    {
+      "case": "机场优先",
+      "observed": "机场旗标打开airport档案；ARP仍为22.149444,113.591389",
+      "pass": true
+    },
+    {
+      "case": "世遗聚合优先",
+      "observed": "×23打开23处列表；大三巴可打开且显示21/30与官方资料链接",
+      "pass": true
+    },
+    {
+      "case": "手机390×844布局",
+      "observed": "iframe真实响应式布局；点击H3615后半屏卡片、上方金边可见；可继续点H3691并放大",
+      "pass": true
+    },
+    {
+      "case": "应用错误",
+      "observed": "浏览器检查无应用错误；46条错误仅来自浏览器扩展元数据通信",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "手机验证为390×844响应式页面内的点击与布局检查，不声称已在实体触屏上验证双指手势。",
+    "统计按2021官方分区归属，展示网格半径160米，不是地籍边界。",
+    "浏览器效果图来自管理预览。"
+  ],
+  "screenshots": [
+    "macaociv-hex-desktop.jpg",
+    "macaociv-hex-mobile.jpg"
+  ]
+}

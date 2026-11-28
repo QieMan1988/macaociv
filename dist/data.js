@@ -1,0 +1,91 @@
+window.MACAO_DATA = {
+  version: '2.4', verified: '2026-11-28', baseline: '2025 完整年度',
+  sources: [
+    {id:'population',title:'2025年全年及第四季人口统计',publisher:'澳门统计暨普查局',period:'2025年末',published:'2026-03-16',url:'https://www.gov.mo/zh-hant/news/1221356/',scope:'全澳总人口、年龄结构、出生及死亡人数。总人口不等同于持澳门居民身份证人口。'},
+    {id:'gdp',title:'2025年全年及第四季本地生产总值详细结果',publisher:'澳门统计暨普查局',period:'2025全年',published:'2026-02-13',url:'https://www.gcs.gov.mo/news/detail/zh-hant/N26BM8Epe1',scope:'本版固定采用2026-02-13发布的修订值；当年价格GDP与实质增长率分别标注。人均GDP不等于个人收入。'},
+    {id:'visitors',title:'2025年全年及12月入境旅客',publisher:'澳门统计暨普查局',period:'2025全年',published:'2026-01-23',url:'https://www.gov.mo/zh-hant/news/1212182/',scope:'入境旅客为人次，同一人多次入境可重复计算；不等于独立人数，也不等于同时在澳人数。'},
+    {id:'land',title:'统计数据库：陆地面积',publisher:'澳门统计暨普查局',period:'2025年',published:null,url:'https://www.dsec.gov.mo/timeseriesdatabase.aspx?keyindicatorid=11',scope:'陆地面积33.4平方公里。用于全澳尺度说明，不从本图网格或海岸线推算。'},
+    {id:'spending',title:'2025年全年及第四季旅客消费调查',publisher:'澳门统计暨普查局',period:'2025全年',published:'2026-02-06',url:'https://www.gcs.gov.mo/news/detail/zh-hant/N26BFn2Rot',scope:'旅客消费不包括博彩；总额与人均值采用公布值，可能因四舍五入存在差异。'},
+    {id:'employment',title:'2025年10月至12月就业调查',publisher:'澳门统计暨普查局',period:'2025年第四季',published:'2026-01-30',url:'https://www.gov.mo/zh-hant/news/1213478/',scope:'收入指标为季度月收入中位数。调查不包括在澳工作但居住境外的人士；跨境劳动者另有估计。'},
+    {id:'health',title:'2025年医疗统计',publisher:'澳门统计暨普查局',period:'2025年末',published:'2026-05-22',url:'https://www.gov.mo/zh-hant/news/1238154/',scope:'全澳6间医院、1,882张住院病床；点位只选取部分代表医院，不据此评估服务可达性或质量。'},
+    {id:'education',title:'2024/2025学年高等教育数字',publisher:'澳门教育及青年发展局',period:'2024/2025学年',published:null,url:'https://mirror1.dsedj.gov.mo/dsedj/stati/2024/c/edu_num24_part1.pdf',scope:'62,463名注册学生，含本地生及外地生；学年指标不与自然年人口直接相除。'},
+    {id:'heritage',title:'Historic Centre of Macao',publisher:'UNESCO World Heritage Centre',period:'2005年列入世界遗产',published:null,url:'https://whc.unesco.org/en/list/1110/',scope:'澳门历史城区为一个世界遗产项目；其组成建筑不分别计为多个世界遗产。'},
+    {id:'heritage-route',title:'澳门历史城区路线',publisher:'澳门文化局',period:'2026年公布的游览路线',published:'2026-01-02',url:'https://www.gov.mo/en/news/391623/',scope:'路线连接22座历史建筑与8个广场前地，本版收录全部30处。'},
+    {id:'heritage-list',title:'澳门世界遗产：组成地点',publisher:'澳门文化局',period:'地点资料',published:null,url:'https://www.wh.gov.mo/en/content/site/',scope:'核对历史城区组成地点及正式名称。'},
+    {id:'lrt',title:'澳门轻轨线路与站点',publisher:'澳门轻轨股份有限公司',period:'2026-11-27核验',published:null,url:'https://www.mlm.com.mo/tc/route.html',scope:'已运营的氹仔线、石排湾线、横琴线；东线列为建设中，不绘作已通车线路。线路在本图经概化，不提供导航或班次保证。'},
+    {id:'energy',title:'澳门电力2025年报告公开公告',publisher:'澳门特别行政区公报 / 澳门电力',period:'2025全年',published:'2026年第23期',url:'https://bo.dsaj.gov.mo/bo/ii/2026/23/anotariais_cn.asp?printer=1',scope:'南方电网输入电量占全年用电量87.2%。供电构成不等于供电可靠性或即时故障风险。'},
+    {id:'ggr',title:'2026澳门年鉴：2025年主要博彩数据',publisher:'澳门新闻局 / 博彩监察协调局资料',period:'2025全年',published:'2026年鉴',url:'https://yearbook.gcs.gov.mo/yearbook_pdf/2026/myb2026cPA01CH12.pdf',scope:'幸运博彩毛收入2,474.04亿澳门元。毛收入不是增加值，不能直接除以GDP称为产业贡献率。'},
+    {id:'osm',title:'OpenStreetMap 澳门地理快照',publisher:'© OpenStreetMap contributors',period:'2026-11-27',published:null,url:'https://www.openstreetmap.org/copyright',scope:'WGS84海岸、水体、主要道路与轻轨；数据依ODbL 1.0提供。线条经简化；本图不构成官方行政界线图。'},
+    {id:'official-map',title:'澳门网上地图',publisher:'澳门土地工务局地理资讯平台',period:'官方网页标示底图更新至2026/10；2026-11-28核验',published:null,url:'https://webmap.gis.gov.mo/',scope:'官方底图核对入口。本图目前仍使用OSM快照，不把官方服务的更新日期当作本图全量数据日期。官方更新记录：https://geomatics.dsscu.gov.mo/zh-hans/services_system.html'},
+    {id:'hospital-location',title:'协和澳门医学中心：交通指南与官网地图',publisher:'离岛医疗综合体北京协和医院澳门医学中心',period:'2026-11-28核验',published:null,url:'https://www.cmm-pumch.gov.mo/transportation-guide/',scope:'采用官网嵌入OpenStreetMap地图的WGS84代表点：22.136492°N、113.565285°E，位于石排湾水塘东北侧。官网另有高德导航链接，其坐标不直接用于本图。代表点不是患者入口或院区边界。'},
+    {id:'hospital-campus',title:'协和院区与石排湾水塘地物核验',publisher:'© OpenStreetMap contributors',period:'2026-11-28检索；院区v8 / 水塘v20',published:null,url:'https://www.openstreetmap.org/way/428421340',scope:'院区way 428421340版本8更新于2025-05-19；水塘way 108771115版本20更新于2026-07-29。院区轮廓用于区分医疗用地与水面，不是法定地籍边界。现有底图已经把实际院区判为陆地，未将真实水塘填平。OSM依ODbL。'},
+    {id:'official-vectors',title:'官方数码化地图：可申请的替换数据',publisher:'澳门土地工务局',period:'官方说明每月更新；2026-11-28核验',published:null,url:'https://geomatics.dsscu.gov.mo/zh-hant/geographical_typeMap.html',scope:'提供1:1000及1:5000的SHP，另有DWG、DGN格式。适合完整替换海岸、水体、建筑等几何；须申请订购并核对许可、坐标系及图层。本版尚未取得或导入该付费数据。'},
+    {id:'official-map-api',title:'官方地理资讯应用程式库',publisher:'澳门土地工务局',period:'2026年服务；2026-11-28核验',published:null,url:'https://geomatics.dsscu.gov.mo/mapapi/',scope:'可申请接入官方地图显示与查询服务；使用需要审核，有免费额度及付费额度。地图服务不等于可自由下载和再分发的完整向量数据。本版尚未接入，仍可离线使用。'},
+    {id:'tourism',title:'澳门旅游局官方旅游资讯',publisher:'澳门旅游局',period:'地点介绍',published:null,url:'https://www.macaotourism.gov.mo/zh-hant/',scope:'旅游与休闲地点的参考入口；展示不包含票价或营业时段。'}
+  ],
+  metrics: [
+    {id:'pop',label:'总人口',value:688900,display:'68.89',unit:'万人',period:'2025年末',source:'population',definition:'年末全澳总人口。0–14岁占11.7%，65岁及以上占15.3%。总人口不是“澳门身份证持有人总数”。'},
+    {id:'gdp',label:'本地生产总值',value:418040000000,display:'4,180.4',unit:'亿澳门元',period:'2025全年 · 当年价',source:'gdp',definition:'采用2026-02-13公布的修订值。全年实质增长4.7%；实质总量相当于2019年的89.6%。'},
+    {id:'visitors',label:'入境旅客',value:40069360,display:'4,006.94',unit:'万人次',period:'2025全年',source:'visitors',definition:'全年来访人次，包含重复到访。不表示4,006.94万个独立访客，也不能理解为同时在澳人口。'},
+    {id:'land',label:'陆地面积',value:33.4,display:'33.4',unit:'km²',period:'2025年',source:'land',definition:'使用统计局公布的陆地面积。本图海岸和六边形仅用于空间表达，未用于计算面积。'}
+  ],
+  series: {
+    age:[{label:'0–14岁',value:11.7,color:'#91bd92'},{label:'15–64岁',value:73.0,color:'#c3a064'},{label:'65岁及以上',value:15.3,color:'#96a9d1'}],
+    visitorTypes:[{label:'不过夜旅客',value:23524943,color:'#d4b56e'},{label:'留宿旅客',value:16544417,color:'#6ea6a8'}],
+    arrivals:[{label:'陆路',value:33084253,color:'#cfb16f'},{label:'海路',value:3935435,color:'#6fa8b3'},{label:'空路',value:3049672,color:'#929fc0'}],
+    population:[{year:2020,value:683100},{year:2021,value:683200},{year:2022,value:672800},{year:2023,value:683700},{year:2024,value:688300},{year:2025,value:688900}]
+  },
+  lenses:[
+    {id:'all',label:'全景地图',en:'CITY ATLAS',icon:'hex',color:'#d4b779',headline:'一座小城，不止一种尺度。',desc:'从半岛街巷到路氹天际线，把城市的生活、流动与公共服务放在同一张地图上。',fact:'33.4',unit:'平方公里陆地',source:'land',note:'地形、建筑与网格为视觉概化；建筑数量和高度不代表人口或真实楼宇。'},
+    {id:'culture',label:'历史与文化',en:'HERITAGE',icon:'heritage',color:'#d6ae6e',headline:'历史嵌在日常街巷里。',desc:'澳门历史城区不是一座孤立的景点，而是由建筑、前地和街道共同构成的城市空间。',fact:'2005',unit:'列入世界遗产名录',source:'heritage',note:'22座历史建筑与8个前地组成相关游览路线；地图只展示其中的代表地点。'},
+    {id:'tourism',label:'旅游与会展',en:'VISITORS',icon:'tower',color:'#c7a5cc',headline:'4006万次到访，怎样进入城市？',desc:'把历史城区、综合度假区、旅游街区与口岸联系起来，再看客流和消费的不同口径。',fact:'4,006.94',unit:'万入境人次 · 2025',source:'visitors',note:'年到访量不是即时客流。地图点位不表示游客数量、酒店收入或产业增加值。'},
+    {id:'transit',label:'口岸与交通',en:'CONNECTIONS',icon:'transit',color:'#7cb9c1',headline:'理解澳门，要先看连接。',desc:'陆路口岸、跨海桥梁、码头、机场和轻轨，串起澳门与周边城市的联系。',fact:'82.6%',unit:'旅客经陆路入境 · 2025',source:'visitors',note:'轻轨按2026-11-27官方页面核验。显示已运营线路，未将东线等规划、在建线路画成已通车。'},
+    {id:'services',label:'医疗与教育',en:'PUBLIC LIFE',icon:'service',color:'#96b5df',headline:'把生活的支点放回地图。',desc:'医院与高等院校是观察生活和城市发展的入口；当前选取代表设施，不代表完整覆盖。',fact:'1,882',unit:'住院病床 · 全澳2025年末',source:'health',note:'全澳6间医院的合计，不是地图内选中医院的床位。医院位置不等于服务能力或就诊可达性。'},
+    {id:'nature',label:'山海与休闲',en:'LAND & WATER',icon:'tree',color:'#8cbb8b',headline:'高密度之外，还有山海。',desc:'路环山体、海滩、水库与公园，为这座紧凑城市提供另一种空间体验。',fact:'路环',unit:'本版山海探索重点',source:'tourism',note:'绿色地块与树木是景观示意，不是遥感土地覆盖分类，也不用于估算绿地率。'}
+  ],
+  regions:[
+    {id:'peninsula',name:'澳门半岛',en:'MACAO PENINSULA',center:[113.547,22.198],zoom:2.0,tag:'街巷 · 世遗 · 生活',description:'以历史城区、北区生活空间和滨水城市界面为观察入口。景点、居住与公共服务相互交织。',theme:'culture'},
+    {id:'taipa',name:'氹仔',en:'TAIPA',center:[113.561,22.156],zoom:2.1,tag:'社区 · 校园 · 对外门户',description:'氹仔旧城区、住宅社区与高校相邻，东侧连接机场和客运码头。',theme:'services'},
+    {id:'cotai',name:'路氹',en:'COTAI',center:[113.566,22.145],zoom:2.2,tag:'度假 · 会展 · 演艺',description:'综合度假区与会展空间集中分布，轻轨将其与机场、口岸及其他生活区联系起来。',theme:'tourism'},
+    {id:'coloane',name:'路环',en:'COLOANE',center:[113.566,22.122],zoom:2.1,tag:'山林 · 海岸 · 社区',description:'路环村、黑沙海滩、石排湾社区和山体景观并存；本版用精选节点展示这一空间层次。',theme:'nature'},
+    {id:'gateways',name:'跨境门户',en:'GATEWAYS',center:[113.556,22.174],zoom:1.05,tag:'口岸 · 桥梁 · 跨境联系',description:'关闸、青茂、大桥口岸与横琴口岸共同构成对外联系。横琴合作区与澳门大学横琴校区单独说明，不将整个横琴计入澳门陆地。',theme:'transit'}
+  ],
+  pois:[
+    {id:'stpaul',name:'大三巴牌坊',aliases:'大三巴 Ruins of St Paul',category:'culture',region:'peninsula',coord:[113.54086,22.19755],symbol:'ruins',priority:10,description:'澳门历史城区的重要组成地点。以教堂遗址和前地为入口，读懂历史建筑如何连接周边街巷。',source:'heritage-list'},
+    {id:'senado',name:'议事亭前地',aliases:'噴水池 Senado',category:'culture',region:'peninsula',coord:[113.53972,22.19348],symbol:'plaza',priority:8,description:'历史城区的公共广场节点；与周边街道、公共建筑共同形成步行空间。',source:'heritage-list'},
+    {id:'ama',name:'妈阁庙',aliases:'媽閣廟 A-Ma Barra',category:'culture',region:'peninsula',coord:[113.53146,22.18635],symbol:'temple',priority:9,description:'历史城区南端的文化节点，邻近妈阁交通枢纽。',source:'heritage-list'},
+    {id:'guia',name:'东望洋灯塔',aliases:'東望洋 松山 Guia lighthouse',category:'culture',region:'peninsula',coord:[113.54903,22.19665],symbol:'lighthouse',priority:7,description:'东望洋炮台、圣母雪地殿教堂及灯塔构成历史城区组成地点，也呈现半岛地形与海岸的关系。',source:'heritage-list'},
+    {id:'mandarin',name:'郑家大屋',aliases:'鄭家大屋 Mandarin House',category:'culture',region:'peninsula',coord:[113.53468,22.18843],symbol:'heritage',priority:3,description:'历史城区的传统住宅节点；与亚婆井前地等空间相联系。',source:'heritage-list'},
+    {id:'taipahouses',name:'龙环葡韵',aliases:'龍環葡韻 Taipa Houses',category:'culture',region:'taipa',coord:[113.56002,22.15388],symbol:'heritage',priority:6,description:'氹仔的历史建筑与休闲空间。本点不计入“澳门历史城区”世界遗产的组成建筑数量。',source:'tourism'},
+    {id:'tower',name:'澳门旅游塔',aliases:'澳門旅遊塔 Macau Tower',category:'tourism',region:'peninsula',coord:[113.53694,22.17976],symbol:'tower',priority:9,description:'半岛南端的观景、会展与旅游设施；在地图中作为滨水城市地标呈现。',source:'tourism'},
+    {id:'cunha',name:'官也街',aliases:'Rua do Cunha',category:'tourism',region:'taipa',coord:[113.55726,22.15356],symbol:'shop',priority:7,description:'氹仔旧城区的旅游步行街节点。本版不据点位数量推算店铺规模或游客密度。',source:'tourism'},
+    {id:'venetian',name:'威尼斯人 · 金光会展',aliases:'威尼斯人 Venetian Cotai Expo',category:'tourism',region:'cotai',coord:[113.55998,22.14843],symbol:'resort',priority:10,description:'路氹综合度假及会展空间的代表节点。点位用于解释空间组织，未分配全澳GDP或旅客总量。',source:'tourism'},
+    {id:'galaxy',name:'澳门银河',aliases:'澳門銀河 Galaxy',category:'tourism',region:'cotai',coord:[113.55399,22.14947],symbol:'resort',priority:6,description:'路氹西侧的综合度假区节点，与氹仔旧城区及交通网络相邻。',source:'tourism'},
+    {id:'wynn',name:'永利皇宫',aliases:'永利皇宮 Wynn Palace',category:'tourism',region:'cotai',coord:[113.57100,22.14704],symbol:'resort',priority:7,description:'路氹东侧的综合度假区代表节点，展示旅游设施在连片城市空间中的分布。',source:'tourism'},
+    {id:'bordergate',name:'关闸口岸',aliases:'關閘 Portas do Cerco Gongbei',category:'transit',region:'gateways',coord:[113.54944,22.21489],symbol:'gate',priority:10,description:'半岛北端、与珠海拱北相连的陆路口岸。本版不提供即时通关量或排队时间。',source:'official-map'},
+    {id:'qingmao',name:'青茂口岸',aliases:'青茂 Qingmao',category:'transit',region:'gateways',coord:[113.54153,22.21425],symbol:'gate',priority:6,description:'半岛西北侧的跨境门户，与珠海一侧相连。',source:'official-map'},
+    {id:'hzmb',name:'港珠澳大桥澳门口岸',aliases:'大橋 HZMB Hong Kong Zhuhai',category:'transit',region:'gateways',coord:[113.57858,22.20310],symbol:'gate',priority:10,description:'位于珠澳口岸人工岛的澳门口岸区；本图区分澳门部分与相邻区域，不将整座人工岛统计为澳门陆地。',source:'official-map'},
+    {id:'hengqin',name:'横琴口岸澳门口岸区',aliases:'橫琴 Hengqin',category:'transit',region:'gateways',coord:[113.54445,22.13758],symbol:'gate',priority:10,description:'澳门与横琴之间的跨境节点，轻轨横琴线连接横琴站与莲花站。口岸区不等同于整个横琴岛。',source:'lrt'},
+    {id:'airport',name:'澳门国际机场',aliases:'澳門國際機場 MFM airport',category:'transit',region:'taipa',coord:[113.57998,22.15617],symbol:'plane',priority:9,description:'氹仔东侧的航空门户。地图上的跑道与陆地轮廓来自地理数据，本点代表航站区。',source:'official-map'},
+    {id:'taipaferry',name:'氹仔客运码头',aliases:'氹仔碼頭 Taipa ferry',category:'transit',region:'taipa',coord:[113.58347,22.16414],symbol:'ferry',priority:7,description:'氹仔东北侧海上门户，与轻轨氹仔码头站相邻。',source:'official-map'},
+    {id:'outerferry',name:'外港客运码头',aliases:'外港碼頭 Outer Harbour ferry',category:'transit',region:'peninsula',coord:[113.55843,22.19743],symbol:'ferry',priority:7,description:'半岛东侧的海上交通节点。年度经海路入境旅客是全澳合计，不是此码头独有流量。',source:'official-map'},
+    {id:'conde',name:'仁伯爵综合医院',aliases:'山頂醫院 仁伯爵 SSM Conde',category:'services',region:'peninsula',coord:[113.54701,22.19364],symbol:'hospital',priority:8,description:'半岛医疗服务的代表设施。全澳病床指标不分摊到此点；本版不提供就诊指引。',source:'official-map'},
+    {id:'kiangwu',name:'镜湖医院',aliases:'鏡湖 Kiang Wu',category:'services',region:'peninsula',coord:[113.54301,22.19936],symbol:'hospital',priority:7,description:'半岛的代表医疗设施，与周边成熟社区相邻。',source:'official-map'},
+    {id:'union',name:'澳门协和医院',aliases:'協和 離島醫療綜合體 北京協和醫院澳門醫學中心 Union hospital',category:'services',region:'cotai',coord:[113.565285,22.136492],symbol:'hospital',priority:9,focusZoom:4.5,description:'离岛医疗综合体北京协和医院澳门医学中心，位于石排湾水塘东北侧的陆地。院区与南侧水塘分别绘制。',source:'hospital-location',locationLabel:'医院官网地图代表点 · 陆地',officialUrl:'https://www.cmm-pumch.gov.mo/transportation-guide/',officialLabel:'医院交通指南与地图',locationNote:'按医院官网嵌入地图的WGS84坐标定位，2026-11-28核验。浅色轮廓为OSM医疗院区，并非法定地籍边界或患者入口。'},
+    {id:'um',name:'澳门大学横琴校区',aliases:'澳門大學 UM University of Macau',category:'services',region:'gateways',coord:[113.54475,22.13067],symbol:'university',priority:9,description:'单独标注的澳门大学横琴校区。其特殊空间安排不意味着整个横琴合作区属于澳门；本图不将横琴整体并入全澳指标。',source:'official-map'},
+    {id:'must',name:'澳门科技大学',aliases:'澳門科技大學 MUST',category:'services',region:'taipa',coord:[113.56946,22.15026],symbol:'university',priority:7,description:'氹仔的高等院校代表节点。全澳高等教育注册学生数按学年统计，不用于估算此校园人数。',source:'education'},
+    {id:'mpu',name:'澳门理工大学',aliases:'澳門理工大學 MPU',category:'services',region:'peninsula',coord:[113.55134,22.19239],symbol:'university',priority:5,description:'半岛高等教育设施的代表节点，展示校园与城市街区的接合。',source:'education'},
+    {id:'hacsa',name:'黑沙海滩',aliases:'黑沙海灘 Hac Sa beach',category:'nature',region:'coloane',coord:[113.57438,22.11927],symbol:'beach',priority:9,description:'路环东侧的滨海休闲节点，与山体及乡郊景观共同呈现澳门的另一种空间尺度。',source:'tourism'},
+    {id:'seacpai',name:'石排湾郊野公园',aliases:'石排灣 熊貓 Seac Pai Van',category:'nature',region:'coloane',coord:[113.55619,22.12653],symbol:'tree',priority:8,description:'路环北部的郊野休闲节点，邻近石排湾社区。公园图标不表示绿地面积或服务半径。',source:'tourism'},
+    {id:'coloanevillage',name:'路环村',aliases:'路環 Coloane village',category:'culture',region:'coloane',coord:[113.55096,22.11378],symbol:'heritage',priority:9,description:'路环西南侧的传统聚落与滨水空间；与半岛历史城区在本版分别呈现。',source:'tourism'},
+    {id:'ka-ho',name:'九澳水库',aliases:'九澳水庫 Ka Ho reservoir',category:'nature',region:'coloane',coord:[113.58028,22.12983],symbol:'water',priority:6,description:'路环东北部的水库及周边景观节点；水体轮廓来自OpenStreetMap，不作为供水容量测量。',source:'osm'},
+    {id:'camoes',name:'白鸽巢公园',aliases:'白鴿巢 Camoes garden',category:'nature',region:'peninsula',coord:[113.53959,22.20003],symbol:'tree',priority:5,description:'半岛旧城区中的公共休闲空间，展示高密度街区与绿色空间的相邻关系。',source:'tourism'}
+  ],
+  stories:[
+    {title:'从北端进入城市',subtitle:'口岸，是理解澳门的第一把钥匙。',region:'peninsula',lens:'transit',poi:'bordergate',text:'2025年82.6%的入境旅客经陆路来澳。关闸、青茂与大桥口岸各处于不同城市界面；年度流量不能直接推成某条街的即时拥挤程度。',source:'visitors'},
+    {title:'历史仍然被日常使用',subtitle:'建筑、前地和街巷构成同一个整体。',region:'peninsula',lens:'culture',poi:'stpaul',text:'澳门历史城区于2005年列入世界遗产名录。浏览大三巴、议事亭前地与妈阁时，重点观察节点之间的空间关系。',source:'heritage'},
+    {title:'来到路氹的另一种尺度',subtitle:'度假、会展与交通在这里相遇。',region:'cotai',lens:'tourism',poi:'venetian',text:'2025年旅客非博彩消费为801.2亿澳门元，而人均非博彩消费为2,000元。旅客总量增加与人均消费变化可以同时发生。',source:'spending'},
+    {title:'再看支撑生活的城市',subtitle:'医院、校园、社区与山海也是主角。',region:'coloane',lens:'services',poi:'union',text:'2025年全澳6间医院共提供1,882张住院病床。设施选点只是观察起点，要回答服务覆盖和可达性，还需要全量设施及交通、人口数据。',source:'health'},
+    {title:'最后，把视线交给山海',subtitle:'同一座城，可以有不同的生活节奏。',region:'coloane',lens:'nature',poi:'hacsa',text:'从黑沙海滩到路环村，再回看半岛与路氹。这张图先帮助理解空间；生态质量、绿地率和步行可达性需另行接入正式数据。',source:'tourism'}
+  ]
+};

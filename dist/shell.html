@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101f2b">
+  <meta name="description" content="一张可以探索的澳门城市图志。用策略地图读懂半岛、氹仔、路氹与路环，追溯人口、旅游、交通和公共服务的真实数据。">
+  <title>澳门图志 · MacaoCiv</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101f2b'/%3E%3Cpath d='M32 9 52 21v23L32 55 12 44V21Z' fill='none' stroke='%23d7b979' stroke-width='3'/%3E%3Cpath d='M20 40 32 19 44 40Z' fill='%23d7b979'/%3E%3C/svg%3E">
+  <!--STYLE-->
+</head>
+<body>
+<svg class="symbol-sheet" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+ <symbol id="i-hex" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Z"/><path d="m3 7 9 5 9-5M12 12v10"/></symbol>
+ <symbol id="i-heritage" viewBox="0 0 24 24"><path d="M3 10h18L12 3ZM5 11v8m5-8v8m4-8v8m5-8v8M3 21h18"/></symbol>
+ <symbol id="i-tower" viewBox="0 0 24 24"><path d="M12 2v3m-3 2h6l-1 5h-4ZM11 12 8 22m5-10 3 10M7 22h10M8 7h8M8 5h8"/></symbol>
+ <symbol id="i-transit" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14M9 6h6M8 21l2-3m6 3-2-3"/><circle cx="9" cy="15" r=".5"/><circle cx="15" cy="15" r=".5"/></symbol>
+ <symbol id="i-service" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6Z"/></symbol>
+ <symbol id="i-tree" viewBox="0 0 24 24"><path d="m12 2-7 9h3l-5 7h18l-5-7h3ZM12 18v4"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+ <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5C9 3 5 3 2 4v16c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Zm0 0v16"/></symbol>
+ <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 3v17h17M8 16v-5m5 5V7m5 9V4"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 6-7 12-7 12S5 16 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+ <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m16 8-2 6-6 2 2-6Z"/></symbol>
+ <symbol id="i-layers" viewBox="0 0 24 24"><path d="m2 8 10-6 10 6-10 6ZM2 13l10 6 10-6M4 18l8 5 8-5"/></symbol>
+ <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="4" r="3"/><circle cx="5" cy="12" r="3"/><circle cx="18" cy="20" r="3"/><path d="m8 10 7-4M8 14l7 4"/></symbol>
+ <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+</defs></svg>
+<header class="topbar">
+  <button class="brand" id="home" aria-label="返回澳门全景"><span class="brand-seal">澳</span><span><strong>澳门图志</strong><small>MACAOCIV · A LIVING ATLAS</small></span></button>
+  <nav class="mainnav" aria-label="主导航">
+    <button class="nav-item active" id="nav-map" aria-label="探索地图"><svg><use href="#i-hex"/></svg><span>探索地图</span></button>
+    <button class="nav-item" id="nav-insights" aria-label="城市观察"><svg><use href="#i-chart"/></svg><span>城市观察</span></button>
+    <button class="nav-item" id="nav-sources" aria-label="资料百科"><svg><use href="#i-book"/></svg><span>资料百科</span></button>
+  </nav>
+  <div class="header-right"><button class="search-open" id="search-open" aria-label="搜索地点"><svg><use href="#i-search"/></svg><span>寻找一个地方</span><kbd>/</kbd></button><button class="round-button" id="about-button" aria-label="关于本图">?</button></div>
+</header>
+<section class="resource-bar" aria-label="澳门主要统计指标" id="resources"></section>
+<main class="atlas" id="atlas">
+  <div class="map-wrap" id="map-wrap">
+    <canvas id="map" tabindex="0" role="img" aria-label="澳门互动策略地图。可用方向键平移，加减号缩放；通过左侧点位清单或搜索选择地点。"></canvas>
+    <div id="map-loading">正在绘制澳门的山海与街巷…</div>
+    <div class="map-heading"><span class="eyebrow">珠江口 · 中国澳门</span><h1>小城，大千世界。</h1><p>把熟悉的地方，重新看一遍。</p></div>
+    <div class="compass" aria-hidden="true"><span>N</span><svg viewBox="0 0 60 70"><path d="M30 5 43 49 30 40 17 49Z" fill="#d6bd85"/><path d="M30 5v35L17 49Z" fill="#7f9295"/><circle cx="30" cy="35" r="23" fill="none" stroke="#c1b185" stroke-opacity=".35"/></svg></div>
+    <div class="map-tooltip" id="map-tooltip" hidden></div>
+    <div class="map-controls" aria-label="地图视角"><button id="zoom-in" aria-label="放大地图">+</button><button id="zoom-out" aria-label="缩小地图">−</button><button id="reset-map" aria-label="显示澳门全图"><svg><use href="#i-compass"/></svg></button></div>
+    <div class="map-scale"><div id="scale-line"></div><span id="scale-label">1 km</span></div>
+    <div class="map-credit"><!--BASE-CREDIT--><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors · ODbL</a><span>空间与建筑经概化 · 非导航地图</span></div>
+    <button class="mobile-panel-toggle" id="mobile-panel-toggle"><svg><use href="#i-book"/></svg>查看城市档案</button>
+  </div>
+  <aside class="lens-panel" aria-label="地图主题与区域">
+    <div class="panel-kicker">换一个角度看澳门</div>
+    <div id="lens-list" class="lens-list"></div>
+    <div class="panel-rule"></div>
+    <div class="panel-kicker">走进一片城区</div>
+    <div class="region-list" id="region-list"></div>
+    <div class="map-switches"><label><input type="checkbox" id="toggle-roads" checked><span>主要道路</span></label><label><input type="checkbox" id="toggle-rail" checked><span>运营轻轨</span></label><label><input type="checkbox" id="toggle-buildings" checked><span>城市模型</span></label></div>
+    <button class="list-button" id="open-places"><svg><use href="#i-pin"/></svg><span>浏览全部地点</span><b id="place-count"></b></button>
+  </aside>
+  <aside class="detail-panel" id="detail-panel" aria-label="所选主题或地点详情"><div id="detail-content"></div></aside>
+  <div class="tour-launch" id="tour-launch"><span class="tour-mark"><svg><use href="#i-compass"/></svg></span><div><strong>沿着城市的脉络，走一遍澳门</strong><small>5个章节 · 从口岸到山海</small></div><button id="start-tour">开始导览</button></div>
+  <section class="tour-card" id="tour-card" hidden aria-label="澳门导览"><div class="tour-top"><span class="eyebrow" id="tour-counter"></span><button class="round-button" id="end-tour" aria-label="结束导览"><svg><use href="#i-close"/></svg></button></div><h2 id="tour-title"></h2><p id="tour-text"></p><div class="tour-bottom"><div class="tour-dots" id="tour-dots"></div><button class="secondary-button" id="tour-prev">上一章</button><button class="primary-button" id="tour-next">下一章</button></div></section>
+  <div class="legend" id="legend"></div>
+</main>
+<div class="statusbar"><span>MacaoCiv 2.4 <i>·</i> <button id="method-link">2021分区 / 2025全澳 / 2026地图</button></span><span class="status-hint">拖动平移 · 滚轮缩放 · 点击旗标探索</span><button id="copy-link"><svg><use href="#i-share"/></svg>复制当前视图链接</button></div>
+<dialog id="modal" aria-labelledby="modal-title"><div class="modal-head"><div><span class="eyebrow" id="modal-kicker"></span><h2 id="modal-title"></h2></div><button class="round-button" id="modal-close" aria-label="关闭对话框"><svg><use href="#i-close"/></svg></button></div><div class="modal-body" id="modal-body"></div></dialog>
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="search-field"><svg><use href="#i-search"/></svg><label class="sr-only" id="search-title" for="search-input">搜索澳门地点</label><input id="search-input" placeholder="试试：大三巴、氹仔、医院、横琴…" autocomplete="off"><button id="search-close">Esc</button></div><div class="search-results" id="search-results"></div><div class="search-footer">搜索本版精选地点与五组浏览区域 · 支持简繁体及英文别名</div></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript><div class="no-js">本图需要JavaScript。请启用后查看互动地图；所有统计来源均在页面数据中保留。</div></noscript>
+<!--DATA-->
+<!--GEO-->
+<!--APP-->
+</body>
+</html>

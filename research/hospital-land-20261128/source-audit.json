@@ -1,0 +1,53 @@
+{
+  "verified": "2026-11-28",
+  "originalPoint": [
+    113.56497,
+    22.13315
+  ],
+  "officialPoint": [
+    113.565285,
+    22.136492
+  ],
+  "displacementMeters": 373.03,
+  "officialMapUrl": "https://www.openstreetmap.org/?mlat=22.136492&mlon=113.565285#map=17/22.136492/113.565285",
+  "pointSource": "https://www.cmm-pumch.gov.mo/transportation-guide/",
+  "crs": "EPSG:4326",
+  "findings": {
+    "oldPointInsideRealReservoir": true,
+    "officialPointInsideHospitalCampus": true,
+    "officialPointAlreadyLandInExistingBasemap": true,
+    "existingCoastAndReservoirPolygonsChanged": false,
+    "oldPointCoordinateSystemProven": false
+  },
+  "baseSnapshot": "2026-11-27T14:24:36Z",
+  "features": [
+    {
+      "name": "协和澳门医学中心院区",
+      "osmId": 428421340,
+      "version": 8,
+      "wayUpdated": "2025-05-19T07:00:38Z",
+      "url": "https://www.openstreetmap.org/way/428421340"
+    },
+    {
+      "name": "石排湾水塘",
+      "osmId": 108771115,
+      "version": 20,
+      "wayUpdated": "2026-07-29T03:54:53Z",
+      "url": "https://www.openstreetmap.org/way/108771115"
+    }
+  ],
+  "sourceFiles": {
+    "hospital-transport.html": {
+      "sha256": "2089613e2635ff872a8fbe2e86a2c003eb1b6cb285b3e213eed30c6a6e38397d"
+    },
+    "hospital-contact.html": {
+      "sha256": "585ea62f862a254031430925b4c0e2bfa7e5c224d8b231c7ee1f6a8827257ef3"
+    },
+    "osm-hospital-way.json": {
+      "sha256": "ea208b46983fbf734d8046f32bd646b6c513f4778a98ddab2690c4a45a69a208"
+    },
+    "osm-reservoir-way.json": {
+      "sha256": "4b9984d521bd3f385dd429df4abb815796fb255e9d54283166c3e45a30fe1a95"
+    }
+  }
+}

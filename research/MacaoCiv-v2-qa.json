@@ -1,0 +1,390 @@
+{
+  "date": "2026-11-27",
+  "referenceChinaCommit": "386760928b3c6615fb44e4a8fb4fbebb5489f3d5",
+  "referenceUSArchiveSHA256": "52b3b2c3cf189b8ceff2376c48188db7ec88634d6a0f73ae254077ed50306314",
+  "uiTestEnvironment": "Chromium desktop; same-origin iframe viewport checks at 390×844 and 768×844",
+  "limitations": [
+    "No physical touch-device test",
+    "No Safari/Firefox compatibility certification",
+    "No pixel-identical or exhaustive upstream developer-tool parity claim",
+    "China reference checked at fixed README/source commit, not every Chinese UI path clicked"
+  ],
+  "rows": [
+    {
+      "id": "01",
+      "feature": "全屏六边形地图",
+      "usaciv": "有",
+      "chinaciv": "有",
+      "macaociv": "地图占据主界面，160m半径网格，按澳门尺度适配",
+      "scope": "已实现",
+      "verification": "桌面1363×937与390/768像素宽布局实际打开，地图正常绘制。"
+    },
+    {
+      "id": "02",
+      "feature": "山林、起伏与城市美术",
+      "usaciv": "MIT绘图模块",
+      "chinaciv": "复用美国版",
+      "macaociv": "直接复用上游地形与城市绘图；高程和绿地决定装饰类型",
+      "scope": "已实现",
+      "verification": "9个上游源模块逐文件SHA256一致；图形图鉴与近景截图核验。"
+    },
+    {
+      "id": "03",
+      "feature": "城市金边旗标",
+      "usaciv": "人口旗标",
+      "chinaciv": "城市旗标",
+      "macaociv": "地点金边旗标；数值透镜显示分区数值旗标",
+      "scope": "已实现",
+      "verification": "地形和人口密度视图实测；旗标分别显示地点与分区数值。"
+    },
+    {
+      "id": "04",
+      "feature": "顶部资源栏",
+      "usaciv": "7类映射产出",
+      "chinaciv": "中国指标映射",
+      "macaociv": "澳门人口、GDP、旅客与面积；点击说明定义",
+      "scope": "本地适配",
+      "verification": "顶部四项显示及来源定义核验；保留全澳统计范围。"
+    },
+    {
+      "id": "05",
+      "feature": "拖动、滚轮、触屏缩放",
+      "usaciv": "有",
+      "chinaciv": "有",
+      "macaociv": "拖动、滚轮、双指及键盘平移缩放",
+      "scope": "已实现",
+      "verification": "桌面拖动及缩放代码核验；触控双指已实现，未进行物理触屏实测。"
+    },
+    {
+      "id": "06",
+      "feature": "视角归位与缩放按钮",
+      "usaciv": "有",
+      "chinaciv": "有",
+      "macaociv": "全景归位、缩放、小地图点击定位",
+      "scope": "已实现",
+      "verification": "全景归位及缩放控件代码/界面核验；小地图映射与视窗绘制源码核验。"
+    },
+    {
+      "id": "07",
+      "feature": "小地图与视窗框",
+      "usaciv": "有",
+      "chinaciv": "继承地图控件",
+      "macaociv": "添加小地图和视窗范围",
+      "scope": "已实现",
+      "verification": "三个视口截图可见小地图和视窗；没有做独立定位精度测量。"
+    },
+    {
+      "id": "08",
+      "feature": "地点与城市搜索",
+      "usaciv": "有",
+      "chinaciv": "有",
+      "macaociv": "23个分区、29处地点、5组游览区；简繁与英文别名",
+      "scope": "已实现",
+      "verification": "搜索黑沙环，返回两个统计分区并可打开档案；别名规则源码核验。"
+    },
+    {
+      "id": "09",
+      "feature": "地图道路、轨道图层",
+      "usaciv": "道路、铁路",
+      "chinaciv": "高速、高铁、铁路",
+      "macaociv": "澳门主要道路、跨海桥梁、3条运营轻轨线",
+      "scope": "本地适配",
+      "verification": "道路与轻轨开关实际切换；仅作地图表达，不声称导航级连通性。"
+    },
+    {
+      "id": "10",
+      "feature": "港口、机场与文化地标",
+      "usaciv": "全量来源图层",
+      "chinaciv": "分期接入，港澳部分缺口",
+      "macaociv": "精选口岸、机场、码头、世遗节点，可独立开关",
+      "scope": "部分数据",
+      "verification": "29处精选地点和7项图层开关核验；未声称完整设施覆盖。"
+    },
+    {
+      "id": "11",
+      "feature": "地形与数值透镜",
+      "usaciv": "多组数值透镜",
+      "chinaciv": "README列作后续",
+      "macaociv": "6个主题视角 + 14个数值透镜",
+      "scope": "已实现",
+      "verification": "14个数值透镜逐一点击：13项为23/23分区，高程517/517地图陆地格。"
+    },
+    {
+      "id": "12",
+      "feature": "人口与年龄透镜",
+      "usaciv": "有",
+      "chinaciv": "待后续",
+      "macaociv": "人数、密度、十年增长、儿童、长者、澳门出生占比",
+      "scope": "已实现",
+      "verification": "六项人口类透镜逐项切换；总量、年龄、性别分项断言通过。"
+    },
+    {
+      "id": "13",
+      "feature": "学历与住宅产权透镜",
+      "usaciv": "有",
+      "chinaciv": "待后续",
+      "macaociv": "高等学历、自置居所、租赁居所、住户数",
+      "scope": "已实现",
+      "verification": "四项学历/居住指标逐项切换；学历与产权分母从原表校核。"
+    },
+    {
+      "id": "14",
+      "feature": "就业与生活透镜",
+      "usaciv": "多组",
+      "chinaciv": "待后续",
+      "macaociv": "劳动参与、失业率、车辆拥有；均明确普查分母",
+      "scope": "本地适配",
+      "verification": "三项就业/生活透镜逐项切换；就业、住户与车辆原表总量校核。"
+    },
+    {
+      "id": "15",
+      "feature": "收入、房价、通勤、宽带",
+      "usaciv": "美国统计来源",
+      "chinaciv": "未完成对应数据",
+      "macaociv": "没有核验可比的澳门分区数据；不提供虚构热力图",
+      "scope": "受数据限制",
+      "verification": "界面与口径说明明确缺口；没有构造这些分区热力图。"
+    },
+    {
+      "id": "16",
+      "feature": "图例、直方图与刷选",
+      "usaciv": "有",
+      "chinaciv": "后续",
+      "macaociv": "颜色标尺、分布图拖选、数字上下限、匹配数量",
+      "scope": "已实现",
+      "verification": "密度≥100000得到6/23；直方图拖动得到46070–113772范围和7/23。"
+    },
+    {
+      "id": "17",
+      "feature": "缺失值与口径",
+      "usaciv": "null与覆盖率",
+      "chinaciv": "覆盖率与年份契约",
+      "macaociv": "缺失区域灰色斜纹，非零；普查、年末、学年分开",
+      "scope": "已实现",
+      "verification": "缺失斜纹渲染源码、时期标签及比例分母核验。"
+    },
+    {
+      "id": "18",
+      "feature": "统计边界及点击查询",
+      "usaciv": "州、县、都会区",
+      "chinaciv": "省、地级行政区",
+      "macaociv": "23个澳门统计分区边界、点选、表格高亮",
+      "scope": "本地适配",
+      "verification": "搜索打开分区、查看边界；导出23个MultiPolygon，路环保留4块外环。"
+    },
+    {
+      "id": "19",
+      "feature": "City View栏目",
+      "usaciv": "市民、产业区、经济等",
+      "chinaciv": "简版城市视图",
+      "macaociv": "市民、分区、经济、就业、资源、比较6栏",
+      "scope": "已实现",
+      "verification": "同一分区的六个栏目逐项打开；内容非空，无NaN/undefined。"
+    },
+    {
+      "id": "20",
+      "feature": "人口小人与结构",
+      "usaciv": "年龄、职业等",
+      "chinaciv": "数据相对简化",
+      "macaociv": "复用上游小人，20人按比例取整；展示精确人数",
+      "scope": "已实现",
+      "verification": "市民视图实际截图；20个人形和精确人数并存，取整方法源码核验。"
+    },
+    {
+      "id": "21",
+      "feature": "行业结构与区位商",
+      "usaciv": "工作地行业数据",
+      "chinaciv": "三次产业",
+      "macaociv": "15行业与9职业；区位商按居住地就业结构计算",
+      "scope": "本地适配",
+      "verification": "15行业、9职业加总均等于363266就业人口；界面及LQ公式源码核验。"
+    },
+    {
+      "id": "22",
+      "feature": "分区GDP与岗位产出",
+      "usaciv": "美国分级GDP/QCEW",
+      "chinaciv": "中国城市GDP",
+      "macaociv": "澳门只展示全澳GDP，不伪造分区GDP或工作地岗位",
+      "scope": "受数据限制",
+      "verification": "全澳GDP保留来源与年份；分区页明确没有分区GDP，未按人口分配。"
+    },
+    {
+      "id": "23",
+      "feature": "同类城市比较",
+      "usaciv": "多指标近邻",
+      "chinaciv": "城市规模比较",
+      "macaociv": "可任意两区比较；人口规模近邻明确排序依据",
+      "scope": "已实现",
+      "verification": "两个黑沙环分区比较表实际打开；任意选择与规模近邻排序源码核验。"
+    },
+    {
+      "id": "24",
+      "feature": "常驻顾问面板",
+      "usaciv": "9组主题+Explorer",
+      "chinaciv": "README列作后续",
+      "macaociv": "总览、人口、经济、居住、知识、交通、文化、山海、供给",
+      "scope": "已实现",
+      "verification": "9组顾问逐项切换，内容非空；主题按澳门资料本地适配。"
+    },
+    {
+      "id": "25",
+      "feature": "Explorer排序与选列",
+      "usaciv": "有",
+      "chinaciv": "后续",
+      "macaociv": "23区/29地点；排序、字段选择、文字与数值过滤",
+      "scope": "已实现",
+      "verification": "排序、选列控件核验；林茂塘搜索为1/23；清除条件恢复23/23。"
+    },
+    {
+      "id": "26",
+      "feature": "Explorer散点与联动",
+      "usaciv": "轴选择、框选",
+      "chinaciv": "后续",
+      "macaociv": "可选横纵轴、框选、表格与地图联动、清除筛选",
+      "scope": "已实现",
+      "verification": "轴选为学历/自置居所；拖动框选得到9/23；清除恢复全部分区。"
+    },
+    {
+      "id": "27",
+      "feature": "数据导出",
+      "usaciv": "相关开发数据工具",
+      "chinaciv": "数据文件",
+      "macaociv": "当前表格CSV、完整JSON、派生地理、离线HTML",
+      "scope": "已实现",
+      "verification": "实际下载并解析CSV/PNG/MP4/离线HTML/GeoJSON；完整JSON结构源码核验。"
+    },
+    {
+      "id": "28",
+      "feature": "Almanac与来源",
+      "usaciv": "有",
+      "chinaciv": "有",
+      "macaociv": "来源百科、分母、年份、缺口、许可证、逐项对照表",
+      "scope": "已实现",
+      "verification": "百科来源、口径、对照与图鉴实际打开；来源链接保留到文件中。"
+    },
+    {
+      "id": "29",
+      "feature": "当前视图分享",
+      "usaciv": "URL及分享面板",
+      "chinaciv": "URL",
+      "macaociv": "保存镜头、图层、透镜、筛选、分区、栏目与顾问",
+      "scope": "已实现",
+      "verification": "数值筛选写入URL，重开URL仍为6/23；其余状态字段序列化源码核验。"
+    },
+    {
+      "id": "30",
+      "feature": "图片分享",
+      "usaciv": "有",
+      "chinaciv": "继承能力",
+      "macaociv": "PNG带标题、指标、日期和来源，不依赖外部截图服务",
+      "scope": "已实现",
+      "verification": "实际下载PNG，Pillow确认1600×1050 RGBA图像。"
+    },
+    {
+      "id": "31",
+      "feature": "图形图鉴",
+      "usaciv": "开发页",
+      "chinaciv": "继承开发资源",
+      "macaociv": "页面内查看上游地形、城市、人口绘图样本",
+      "scope": "已实现",
+      "verification": "图鉴4个Canvas和人口SVG实际打开、截图观察。"
+    },
+    {
+      "id": "32",
+      "feature": "短片导出",
+      "usaciv": "开发预告片工具",
+      "chinaciv": "开发资源",
+      "macaociv": "12秒静音MP4，基于WebCodecs；检测兼容性和取消",
+      "scope": "能力适配",
+      "verification": "实际编码并下载，ffprobe确认H.264、1280×720、24fps、288帧、12秒。"
+    },
+    {
+      "id": "33",
+      "feature": "军事、宗教、灾害、货运",
+      "usaciv": "美国专有数据",
+      "chinaciv": "首阶段明确不接入",
+      "macaociv": "澳门版本不硬套；记录数据缺口与不适用之处",
+      "scope": "不适用/缺数据",
+      "verification": "与参考项目覆盖范围对照，标为不适用或缺数据；无伪造占位量。"
+    },
+    {
+      "id": "34",
+      "feature": "跨设备与键盘",
+      "usaciv": "响应式与快捷键",
+      "chinaciv": "继承",
+      "macaociv": "紧凑手机栏、可关闭面板、键盘搜索、L/M/R/F快捷键",
+      "scope": "已实现",
+      "verification": "390×844和768×844网页宽度等于内容宽度；手机面板展开/切换/关闭实测。快捷键源码核验。"
+    },
+    {
+      "id": "35",
+      "feature": "时间与空间口径",
+      "usaciv": "多个来源时期",
+      "chinaciv": "2023统计等",
+      "macaociv": "2021分区、2025全澳、2026地图；路环分区含路氹",
+      "scope": "已实现",
+      "verification": "普查原表、GIS范围和UI时期核验；三个时期没有混称为实时数据。"
+    },
+    {
+      "id": "36",
+      "feature": "许可与代码溯源",
+      "usaciv": "MIT代码",
+      "chinaciv": "MIT代码",
+      "macaociv": "保留上游LICENSE、源文件及哈希；数据许可另列",
+      "scope": "已实现",
+      "verification": "上游LICENSE存在，9份原文件哈希一致；数据许可单列。"
+    }
+  ],
+  "exports": {
+    "video": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "24/1",
+          "nb_frames": "288"
+        }
+      ],
+      "format": {
+        "duration": "12.000000"
+      }
+    },
+    "files": {
+      "filtered.csv": {
+        "bytes": 192,
+        "sha256": "a853a12b398791c619ab9d13212a16c786d28455efab9b3f2f425de794a3beff"
+      },
+      "share.png": {
+        "bytes": 1235118,
+        "sha256": "1ce4c8047b657c49f314714e61927b36f3ae325f5b54f60a33e3dbfd39e9fb88"
+      },
+      "trailer.mp4": {
+        "bytes": 5922515,
+        "sha256": "17b51f8559e537ba308c4c7661ef1ad9250dfa48c21c802c37d96e52afc85561"
+      },
+      "offline.html": {
+        "bytes": 1107225,
+        "sha256": "27bc69c41ff6d249a1db108a16ae9ded58e37982af35dd880dd7c6d821aa9808"
+      },
+      "districts.geojson": {
+        "bytes": 71205,
+        "sha256": "931c184a5305edd01eab571b1cb69d839c6244db23de9b404940e319b657dd46"
+      }
+    }
+  },
+  "dataChecks": {
+    "districts": 23,
+    "landPopulation": 681293,
+    "waterPopulationSeparatelyReported": 777,
+    "employed": 363266,
+    "industryGroups": 15,
+    "occupationGroups": 9,
+    "densityGE100000": 6,
+    "multiPolygonFeatures": 23,
+    "coloaneSeparatePolygons": 4,
+    "upstreamFilesHashMatched": 9
+  }
+}

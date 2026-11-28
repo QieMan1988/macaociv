@@ -1,0 +1,54 @@
+{
+  "version": "2.1",
+  "date": "2026-11-28",
+  "scope": [
+    "机场参考点与跑道地物",
+    "历史城区30处完整名录与显示"
+  ],
+  "browserChecks": {
+    "heritageDetailLinks": {
+      "passed": 30,
+      "total": 30
+    },
+    "heritageCategorySearchResults": 32,
+    "heritageFilterOldCityWall": 1,
+    "clusterClick": {
+      "members": 4,
+      "selected": "old-city-walls",
+      "modalClosed": true
+    },
+    "desktopAllHeritageInView": 30,
+    "mobileWidth": 390,
+    "mobileAllHeritageInView": 30,
+    "mobileListSelection": "camoes-square",
+    "airportSearchSelection": "22.149444°N, 113.591389°E",
+    "selectedMarkerVisible": "白鸽巢前地：29号圆点与相邻聚合点分离，保持最上层"
+  },
+  "counts": {
+    "allPlacesBefore": 29,
+    "allPlacesAfter": 54,
+    "cultureBefore": 7,
+    "cultureAfter": 32,
+    "historicCentreBefore": 5,
+    "historicCentreAfter": 30,
+    "historicBuildings": 22,
+    "squares": 8
+  },
+  "causes": [
+    "机场旧点113.57998,22.15617落在航站区和跑道之间的水面；旧机场地形矩形规则先判断绿地，导致植被装饰。",
+    "文化面板错误地强调29个所有类别地点总数；仅5个世遗组成点与2个其他文化点；名称避让及数量上限让可见名称更少。"
+  ],
+  "implementation": [
+    "使用AACM跑道中点ARP；实际OSM机场线面；机场区域优先抑制城市及树木装饰。",
+    "文化局30个游径点一一对应；分组完整列表；数字聚合可展开；选中地点保持独立，聚合点可在相邻时避让并连线。",
+    "所有地点总数统一为数据长度；文化检索不再截断为24个；地图范围适配侧栏与手机底栏。"
+  ],
+  "evidence": [
+    "data-check.json",
+    "browser-click-check.json",
+    "airport-after.jpg",
+    "heritage-after.jpg",
+    "mobile-after.jpg",
+    "selected-marker-after.jpg"
+  ]
+}

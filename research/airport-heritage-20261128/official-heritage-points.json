@@ -1,0 +1,662 @@
+[
+  {
+    "plan": 21010,
+    "route": 32042,
+    "properties": {
+      "plan": 21010,
+      "route": 32042,
+      "num": "1",
+      "message": "妈祖阁（妈阁庙）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53132773584134,
+        22.186119665841602
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32043,
+    "properties": {
+      "plan": 21010,
+      "route": 32043,
+      "num": "2",
+      "message": "妈阁庙前地",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.530906,
+        22.186279
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32044,
+    "properties": {
+      "plan": 21010,
+      "route": 32044,
+      "num": "3",
+      "message": "海事及水务局大楼（原摩尔兵营旧址）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5327145060187,
+        22.1875604171157
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32045,
+    "properties": {
+      "plan": 21010,
+      "route": 32045,
+      "num": "4",
+      "message": "亚婆井前地",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5350079311353,
+        22.188457970692152
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32046,
+    "properties": {
+      "plan": 21010,
+      "route": 32046,
+      "num": "5",
+      "message": "郑家大屋",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53432441008195,
+        22.18849114239345
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32047,
+    "properties": {
+      "plan": 21010,
+      "route": 32047,
+      "num": "6",
+      "message": "圣老楞佐堂及前地（风顺堂）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53677708713705,
+        22.19068682334543
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32048,
+    "properties": {
+      "plan": 21010,
+      "route": 32048,
+      "num": "7",
+      "message": "圣若瑟修院大楼、圣若瑟修院教堂、前地及石阶",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53747442353479,
+        22.191922304804695
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32049,
+    "properties": {
+      "plan": 21010,
+      "route": 32049,
+      "num": "8",
+      "message": "岗顶前地",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53821427920805,
+        22.19232891958684
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32050,
+    "properties": {
+      "plan": 21010,
+      "route": 32050,
+      "num": "9",
+      "message": "岗顶剧院",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53826181335009,
+        22.191955270976937
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32051,
+    "properties": {
+      "plan": 21010,
+      "route": 32051,
+      "num": "10",
+      "message": "何东图书馆大楼",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53761140320003,
+        22.19235558836533
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32052,
+    "properties": {
+      "plan": 21010,
+      "route": 32052,
+      "num": "11",
+      "message": "圣奥斯定堂",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53835500084621,
+        22.192373437102255
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32053,
+    "properties": {
+      "plan": 21010,
+      "route": 32053,
+      "num": "12",
+      "message": "巿政署大楼（原巿政厅旧址）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53962806243145,
+        22.193416787153186
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32054,
+    "properties": {
+      "plan": 21010,
+      "route": 32054,
+      "num": "13",
+      "message": "议事亭前地",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53990918524933,
+        22.19367616667077
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32055,
+    "properties": {
+      "plan": 21010,
+      "route": 32055,
+      "num": "14",
+      "message": "三街会馆（关帝古庙）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5394192166444,
+        22.194040252645422
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32056,
+    "properties": {
+      "plan": 21010,
+      "route": 32056,
+      "num": "15",
+      "message": "澳门仁慈堂大楼",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.54018030047365,
+        22.193730923786184
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32057,
+    "properties": {
+      "plan": 21010,
+      "route": 32057,
+      "num": "16",
+      "message": "主教座堂（大堂）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.54148955909693,
+        22.193667806365585
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32058,
+    "properties": {
+      "plan": 21010,
+      "route": 32058,
+      "num": "17",
+      "message": "大堂前地",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.54113253993322,
+        22.193742597008598
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32059,
+    "properties": {
+      "plan": 21010,
+      "route": 32059,
+      "num": "18",
+      "message": "卢家大屋",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.54117023740748,
+        22.194208133044135
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32060,
+    "properties": {
+      "plan": 21010,
+      "route": 32060,
+      "num": "19",
+      "message": "玫瑰圣母堂（板樟堂）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.54041156309187,
+        22.1946811448017
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32061,
+    "properties": {
+      "plan": 21010,
+      "route": 32061,
+      "num": "20",
+      "message": "板樟堂前地",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.54048813387244,
+        22.194403437982395
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32062,
+    "properties": {
+      "plan": 21010,
+      "route": 32062,
+      "num": "21",
+      "message": " 圣保禄学院天主之母教堂遗址（大三巴牌坊、前地及石阶）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.54083940119918,
+        22.19741790001639
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32063,
+    "properties": {
+      "plan": 21010,
+      "route": 32063,
+      "num": "22",
+      "message": "耶稣会纪念广场",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5408242505195,
+        22.19671408944501
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32065,
+    "properties": {
+      "plan": 21010,
+      "route": 32065,
+      "num": "23",
+      "message": "哪咤庙（大三巴）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.54065808543474,
+        22.197707684953265
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32066,
+    "properties": {
+      "plan": 21010,
+      "route": 32066,
+      "num": "24",
+      "message": "城墙遗迹（圣方济各斜巷一段）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5405615987337,
+        22.197656713163568
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32067,
+    "properties": {
+      "plan": 21010,
+      "route": 32067,
+      "num": "25",
+      "message": "大炮台（中央炮台）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.5422485982981,
+        22.196979819793814
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32068,
+    "properties": {
+      "plan": 21010,
+      "route": 32068,
+      "num": "26",
+      "message": "圣安多尼堂及前地（花王堂）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53946443004473,
+        22.19896876197371
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32069,
+    "properties": {
+      "plan": 21010,
+      "route": 32069,
+      "num": "27",
+      "message": "东方基金会会址（原贾梅士花园房屋旧址）",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53984723084496,
+        22.200228568192472
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32070,
+    "properties": {
+      "plan": 21010,
+      "route": 32070,
+      "num": "28",
+      "message": "基督教坟场",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53997682551012,
+        22.19978739567859
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32071,
+    "properties": {
+      "plan": 21010,
+      "route": 32071,
+      "num": "29",
+      "message": "白鸽巢前地",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.53949551583626,
+        22.199544783689326
+      ]
+    }
+  },
+  {
+    "plan": 21010,
+    "route": 32072,
+    "properties": {
+      "plan": 21010,
+      "route": 32072,
+      "num": "30",
+      "message": "东望洋炮台、圣母雪地殿教堂及灯塔",
+      "color": "red",
+      "iconSize": [
+        26,
+        26
+      ]
+    },
+    "geometry": {
+      "type": "Point",
+      "coordinates": [
+        113.54961796662833,
+        22.19646641202069
+      ]
+    }
+  }
+]

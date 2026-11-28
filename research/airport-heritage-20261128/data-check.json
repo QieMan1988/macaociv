@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "places": 54,
+  "culture": 32,
+  "heritage": 30,
+  "buildings": 22,
+  "squares": 8,
+  "uniqueRouteNumbers": 30,
+  "officialCoordinatesMatched": 30,
+  "airportArp": [
+    113.59138888888889,
+    22.149444444444445
+  ],
+  "arpDistanceToOsmRunwayMetres": 1.05,
+  "airportFeatures": 56
+}

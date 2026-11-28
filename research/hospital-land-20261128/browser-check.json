@@ -1,0 +1,39 @@
+{
+  "verified": "2026-11-28",
+  "environment": "Chromium managed preview at http://127.0.0.1:4173/; desktop 1363x936 viewport",
+  "appVersion": "2.3",
+  "browserChecks": [
+    {
+      "action": "Search 協和 and select hospital",
+      "observed": "Official coordinate 22.136492N,113.565285E; location label land; campus north of named reservoir"
+    },
+    {
+      "action": "Click bare campus hex",
+      "observed": "cell 4492 / H4493; 城市地表; 路环区, includes Cotai; 1 POI in cell"
+    },
+    {
+      "action": "Click reservoir hex",
+      "observed": "cell 4564 / H4565; 水域; no land population or elevation assigned"
+    },
+    {
+      "action": "Reload reservoir URL",
+      "observed": "H4565 water state restored; version 2.3"
+    },
+    {
+      "action": "Open hospital source button",
+      "observed": "Hospital official transport page, source date and WGS84 coordinate shown; external URL correct"
+    }
+  ],
+  "screenshots": [
+    "before.jpg",
+    "after.jpg",
+    "reservoir.jpg"
+  ],
+  "limits": [
+    "No physical touch-device test in this point-data change.",
+    "Production acceptance is separately confirmed by Sites deployment status.",
+    "Coastline and original reservoir polygons are unchanged.",
+    "Official SHP and map API were researched but not purchased or connected.",
+    "Browser extension metadata errors were present; no application error was identified from the inspected console entries."
+  ]
+}

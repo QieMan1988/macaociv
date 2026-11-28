@@ -1,0 +1,38 @@
+{
+  "pass": true,
+  "appVersion": "2.3",
+  "hospital": {
+    "coord": [
+      113.565285,
+      22.136492
+    ],
+    "hexId": 4492,
+    "hexLabel": "H4493",
+    "center": [
+      113.56575233460929,
+      22.13712863816026
+    ],
+    "pointSurface": "land",
+    "hexSurface": "land",
+    "statisticalDistrict": 23
+  },
+  "reservoir": {
+    "hexId": 4564,
+    "hexSurface": "water",
+    "originalWrongPointStillWater": true
+  },
+  "preserved": {
+    "places": 54,
+    "heritage": 30
+  },
+  "coastalReview": [
+    {
+      "id": "outerferry",
+      "status": "separate shoreline-point review needed; unchanged in this fix"
+    },
+    {
+      "id": "hacsa",
+      "status": "separate shoreline-point review needed; unchanged in this fix"
+    }
+  ]
+}

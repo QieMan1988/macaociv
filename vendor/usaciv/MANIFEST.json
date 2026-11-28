@@ -1,0 +1,43 @@
+{
+  "source": "https://karpathy.ai/usaciv/usaciv-source.zip",
+  "retrieved": "2026-11-27",
+  "archive_sha256": "52b3b2c3cf189b8ceff2376c48188db7ec88634d6a0f73ae254077ed50306314",
+  "files": [
+    {
+      "path": "web/js/hex.js",
+      "sha256": "0a7e4af8d3218842611f6d1c229dd4244971ad1ad22b771c17245e166c0036c9"
+    },
+    {
+      "path": "web/js/color.js",
+      "sha256": "1b53461b7c92c2529ae3d32605d500282ac8cbc73912ef685950658650515809"
+    },
+    {
+      "path": "web/js/terrain.js",
+      "sha256": "181026c9f8af5c0ebcb9e488230c32fca59a6f7e948283f9eaae10aa4e28828a"
+    },
+    {
+      "path": "web/js/render/art/sprites.js",
+      "sha256": "8f89f742d537345b173c99a2c6957d51b215422c2a7d596dd4ba18130bf66264"
+    },
+    {
+      "path": "web/js/render/art/lod.js",
+      "sha256": "662f0ff0ad0e712a4795647d33d242c5f5f0cc9e15a70dd20fa8f1d3f8cea053"
+    },
+    {
+      "path": "web/js/render/art/city.js",
+      "sha256": "575ec157a4a59b7452a4836800946e33347ff8f4b97bc06bf598098caee73502"
+    },
+    {
+      "path": "web/js/render/art/terrain.js",
+      "sha256": "e63c4f9f76a73cd1abe396abcad48f2181c95c053337c3ce28eb22e3fab7d67e"
+    },
+    {
+      "path": "web/js/render/art/people.js",
+      "sha256": "47b9f62dad35160213ecf18f939349ce970c0991ca8e767f46dc596c8c8482d0"
+    },
+    {
+      "path": "web/dev/trailer/mp4.js",
+      "sha256": "0e894d4e55f32aba235230bef1d055945d78b2acc424d7335469e5e1ff71c00e"
+    }
+  ]
+}

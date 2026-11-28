@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+private-data/
+research/hospital-land-20261128/hospital-*.html
