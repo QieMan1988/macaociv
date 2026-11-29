@@ -12,6 +12,8 @@ Attribution and contributor details:
 
 https://www.openstreetmap.org/copyright
 
+The in-map credit links to OpenStreetMap. Use the atlas’s data export or [download the geographic snapshot](https://github.com/QieMan1988/macaociv/blob/main/dist/geo.json).
+
 The UI provides a download of the derived geographic data, including its CRS,
 timestamp, caveats and licence. The raw snapshot includes the publisher's
 metadata. Geometry has been simplified and its display is not an official map.
@@ -20,7 +22,7 @@ metadata. Geometry has been simplified and its display is not an official map.
 
 Facts and numeric statistics are attributed individually in `dist/data.js` and
 the in-app Almanac. The code licence does not relicense source publications.
-Figures retain their reference period and unit. Most statistics refer to 2025;
+DSEC permits reproduction of statistical data with source attribution. See the [Guide to Macao Statistical Publications](https://www.dsec.gov.mo/File/GuideToMacaoStatisticalPublication.aspx?lang=en-US). Figures retain their reference period and unit. Most statistics refer to 2025;
 Q4 employment and 2024/2025 education are explicitly identified exceptions.
 
 All 54 displayed points are bound to the register in `data/calibration/points.json`.
@@ -71,6 +73,8 @@ colour is inferred.
 https://github.com/tilezen/joerd
 https://registry.opendata.aws/terrain-tiles/
 https://s3.amazonaws.com/elevation-tiles-prod/skadi/N22/N22E113.hgt.gz
+
+Mapzen / Tilezen credits the U.S. Geological Survey for global SRTM and GMTED2010 and NOAA for global ETOPO1. The provider documents [its source-specific rights and attribution](https://github.com/tilezen/joerd/blob/master/docs/attribution.md). The exact contributing source is not identified per cell in the HGT file.
 
 One-arc-second HGT tile N22E113, 3601 × 3601 signed big-endian samples. Source
 collection incorporates SRTM and other elevation products; its source-specific

@@ -1,12 +1,10 @@
 # 澳门图志 · MacaoCiv 2.4
 
-澳门城市地图，参考 [usaciv](https://karpathy.ai/usaciv/) 与
-[chinaciv](https://github.com/threeaus/chinaciv)。第二版使用上游MIT地形、城市和人口绘图模块，
-重新组织紧凑工具栏、分区透镜、城市视图与顾问探索器。
+MacaoCiv 是一張獨立製作的澳門互動地圖。點選六角地塊可查看地形與普查分區，搜尋地點可核對座標和資料來源。地圖參考 [usaciv](https://karpathy.ai/usaciv/) 與 [chinaciv](https://github.com/threeaus/chinaciv)，沿用上游 MIT 授權的地形、城市與人物繪圖模組。
+
+**[開啟澳門圖志](https://qieman1988.github.io/macaociv/)** · [備用網站](https://macaociv-city-atlas.coolgwt.chatgpt.site/) · [回報地點或數據問題](https://github.com/QieMan1988/macaociv/issues) · [資料來源與授權](DATA_LICENSES.md)
 
 ![澳門圖志的全澳地圖及探索工具](research/qa-v2/overview.jpg)
-
-[開啟澳門圖志](https://macaociv-city-atlas.coolgwt.chatgpt.site/) · [MacaoCiv 原始碼](https://github.com/QieMan1988/macaociv)
 
 ## 2.4 · 全部地點校準
 
@@ -16,9 +14,10 @@
 
 ### 開啟與建置
 
-直接開啟 `dist/index.html` 即可離線瀏覽。靜態網站可把 `dist/` 設為網站根目錄。GitHub Pages 亦可從 `main` 的根目錄發布，根目錄入口會保留分享連結的位置與圖層設定。
+直接開啟 `dist/index.html` 即可離線瀏覽。靜態網站可把 `dist/` 設為網站根目錄。GitHub Pages 從 `main` 的根目錄直接發布。預設建置會同步產生根目錄和 `dist/` 裡的兩個相同頁面，地點與視角分享連結可直接在公開網址使用。
 
 ```sh
+python3 scripts/bundle_art.py
 python3 scripts/build_site.py
 node scripts/check_calibration.cjs
 node scripts/check_hex_grid.cjs

@@ -25,7 +25,8 @@ def visit(path):
 
 for entry in entries:
     visit(entry)
-out = ['/* Selected art and MP4 code from usaciv. Copyright (c) 2026 Andrej Karpathy. MIT. Full license in vendor/usaciv/LICENSE. */',
+upstream_notice = (SRC / 'LICENSE').read_text(encoding='utf-8').strip()
+out = ['/*! usaciv art and MP4 modules\n' + upstream_notice + '\n*/',
        '(function(){ const factories = {}, cache = {};']
 for path, source in modules.items():
     out.append(f'factories[{json.dumps(path)}] = function(require){{\n{source}\n}};')
